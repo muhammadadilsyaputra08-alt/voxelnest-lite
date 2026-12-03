@@ -1,0 +1,3285 @@
+{
+ "assets": [
+  {
+   "id": "grass_block",
+   "type": "block",
+   "name": "Verdant Soil",
+   "category": "Natural Blocks",
+   "render": "cube",
+   "faces": [
+    "bottom",
+    "side",
+    "top"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": true,
+   "size": "16x16",
+   "files": [
+    "blocks/grass_block_top.png",
+    "blocks/grass_block_side.png",
+    "blocks/grass_block_bottom.png",
+    "blocks/icons/grass_block_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "dirt",
+   "type": "block",
+   "name": "Earth Block",
+   "category": "Natural Blocks",
+   "render": "cube",
+   "faces": [
+    "all"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": true,
+   "size": "16x16",
+   "files": [
+    "blocks/dirt.png",
+    "blocks/icons/dirt_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "coarse_dirt",
+   "type": "block",
+   "name": "Dry Earth",
+   "category": "Natural Blocks",
+   "render": "cube",
+   "faces": [
+    "all"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/coarse_dirt.png",
+    "blocks/icons/coarse_dirt_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "stone",
+   "type": "block",
+   "name": "Slate Stone",
+   "category": "Natural Blocks",
+   "render": "cube",
+   "faces": [
+    "all"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": true,
+   "size": "16x16",
+   "files": [
+    "blocks/stone.png",
+    "blocks/icons/stone_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "deep_stone",
+   "type": "block",
+   "name": "Deep Slate",
+   "category": "Natural Blocks",
+   "render": "cube",
+   "faces": [
+    "all"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/deep_stone.png",
+    "blocks/icons/deep_stone_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "sand",
+   "type": "block",
+   "name": "Fine Sand",
+   "category": "Natural Blocks",
+   "render": "cube",
+   "faces": [
+    "all"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": true,
+   "size": "16x16",
+   "files": [
+    "blocks/sand.png",
+    "blocks/icons/sand_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "red_sand",
+   "type": "block",
+   "name": "Ember Sand",
+   "category": "Natural Blocks",
+   "render": "cube",
+   "faces": [
+    "all"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/red_sand.png",
+    "blocks/icons/red_sand_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "gravel",
+   "type": "block",
+   "name": "Loose Gravel",
+   "category": "Natural Blocks",
+   "render": "cube",
+   "faces": [
+    "all"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/gravel.png",
+    "blocks/icons/gravel_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "clay",
+   "type": "block",
+   "name": "Soft Clay",
+   "category": "Natural Blocks",
+   "render": "cube",
+   "faces": [
+    "all"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/clay.png",
+    "blocks/icons/clay_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "bedrock",
+   "type": "block",
+   "name": "Core Rock",
+   "category": "Natural Blocks",
+   "render": "cube",
+   "faces": [
+    "all"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/bedrock.png",
+    "blocks/icons/bedrock_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "snow",
+   "type": "block",
+   "name": "Snow Layer",
+   "category": "Natural Blocks",
+   "render": "cube",
+   "faces": [
+    "all"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/snow.png",
+    "blocks/icons/snow_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "ice",
+   "type": "block",
+   "name": "Frozen Water",
+   "category": "Natural Blocks",
+   "render": "cutout",
+   "faces": [
+    "all"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/ice.png",
+    "blocks/icons/ice_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "oak_log",
+   "type": "block",
+   "name": "Oakwood Log",
+   "category": "Wood & Vegetation Blocks",
+   "render": "cube",
+   "faces": [
+    "bottom",
+    "side",
+    "top"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": true,
+   "size": "16x16",
+   "files": [
+    "blocks/oak_log_top.png",
+    "blocks/oak_log_side.png",
+    "blocks/oak_log_bottom.png",
+    "blocks/icons/oak_log_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "pine_log",
+   "type": "block",
+   "name": "Frostpine Log",
+   "category": "Wood & Vegetation Blocks",
+   "render": "cube",
+   "faces": [
+    "bottom",
+    "side",
+    "top"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/pine_log_top.png",
+    "blocks/pine_log_side.png",
+    "blocks/pine_log_bottom.png",
+    "blocks/icons/pine_log_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "amber_log",
+   "type": "block",
+   "name": "Amberwood Log",
+   "category": "Wood & Vegetation Blocks",
+   "render": "cube",
+   "faces": [
+    "bottom",
+    "side",
+    "top"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/amber_log_top.png",
+    "blocks/amber_log_side.png",
+    "blocks/amber_log_bottom.png",
+    "blocks/icons/amber_log_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "hollow_log",
+   "type": "block",
+   "name": "Hollowwood Log",
+   "category": "Wood & Vegetation Blocks",
+   "render": "cube",
+   "faces": [
+    "bottom",
+    "side",
+    "top"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/hollow_log_top.png",
+    "blocks/hollow_log_side.png",
+    "blocks/hollow_log_bottom.png",
+    "blocks/icons/hollow_log_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "oak_leaves",
+   "type": "block",
+   "name": "Oak Leaves",
+   "category": "Wood & Vegetation Blocks",
+   "render": "cutout",
+   "faces": [
+    "all"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": true,
+   "size": "16x16",
+   "files": [
+    "blocks/oak_leaves.png",
+    "blocks/icons/oak_leaves_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "pine_leaves",
+   "type": "block",
+   "name": "Frostpine Leaves",
+   "category": "Wood & Vegetation Blocks",
+   "render": "cutout",
+   "faces": [
+    "all"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/pine_leaves.png",
+    "blocks/icons/pine_leaves_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "amber_leaves",
+   "type": "block",
+   "name": "Amber Leaves",
+   "category": "Wood & Vegetation Blocks",
+   "render": "cutout",
+   "faces": [
+    "all"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/amber_leaves.png",
+    "blocks/icons/amber_leaves_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "roots",
+   "type": "block",
+   "name": "Forest Roots",
+   "category": "Wood & Vegetation Blocks",
+   "render": "sprite",
+   "faces": [
+    "sprite"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/roots_sprite.png",
+    "blocks/icons/roots_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "vines",
+   "type": "block",
+   "name": "Hanging Vines",
+   "category": "Wood & Vegetation Blocks",
+   "render": "sprite",
+   "faces": [
+    "sprite"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/vines_sprite.png",
+    "blocks/icons/vines_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "dry_bush",
+   "type": "block",
+   "name": "Dry Bush",
+   "category": "Wood & Vegetation Blocks",
+   "render": "sprite",
+   "faces": [
+    "sprite"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/dry_bush_sprite.png",
+    "blocks/icons/dry_bush_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "tall_grass",
+   "type": "block",
+   "name": "Tall Grass",
+   "category": "Wood & Vegetation Blocks",
+   "render": "sprite",
+   "faces": [
+    "sprite"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/tall_grass_sprite.png",
+    "blocks/icons/tall_grass_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "wild_flower",
+   "type": "block",
+   "name": "Wild Flower",
+   "category": "Wood & Vegetation Blocks",
+   "render": "sprite",
+   "faces": [
+    "sprite"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/wild_flower_sprite.png",
+    "blocks/icons/wild_flower_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "red_mushroom",
+   "type": "block",
+   "name": "Crimson Mushroom",
+   "category": "Wood & Vegetation Blocks",
+   "render": "sprite",
+   "faces": [
+    "sprite"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/red_mushroom_sprite.png",
+    "blocks/icons/red_mushroom_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "blue_mushroom",
+   "type": "block",
+   "name": "Azure Mushroom",
+   "category": "Wood & Vegetation Blocks",
+   "render": "sprite",
+   "faces": [
+    "sprite"
+   ],
+   "animated": true,
+   "frames": 4,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/blue_mushroom_sprite.png",
+    "blocks/anim/blue_mushroom_sprite_anim.png",
+    "blocks/icons/blue_mushroom_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "coal_ore",
+   "type": "block",
+   "name": "Coal Ore",
+   "category": "Mineral & Ore Blocks",
+   "render": "cube",
+   "faces": [
+    "all"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": true,
+   "size": "16x16",
+   "files": [
+    "blocks/coal_ore.png",
+    "blocks/icons/coal_ore_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "copper_vein",
+   "type": "block",
+   "name": "Copper Vein",
+   "category": "Mineral & Ore Blocks",
+   "render": "cube",
+   "faces": [
+    "all"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/copper_vein.png",
+    "blocks/icons/copper_vein_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "iron_ore",
+   "type": "block",
+   "name": "Iron Ore",
+   "category": "Mineral & Ore Blocks",
+   "render": "cube",
+   "faces": [
+    "all"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": true,
+   "size": "16x16",
+   "files": [
+    "blocks/iron_ore.png",
+    "blocks/icons/iron_ore_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "gold_ore",
+   "type": "block",
+   "name": "Gold Ore",
+   "category": "Mineral & Ore Blocks",
+   "render": "cube",
+   "faces": [
+    "all"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/gold_ore.png",
+    "blocks/icons/gold_ore_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "luminite_ore",
+   "type": "block",
+   "name": "Luminite Ore",
+   "category": "Mineral & Ore Blocks",
+   "render": "cube",
+   "faces": [
+    "all"
+   ],
+   "animated": true,
+   "frames": 4,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/luminite_ore.png",
+    "blocks/anim/luminite_ore_anim.png",
+    "blocks/icons/luminite_ore_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "ruby_deposit",
+   "type": "block",
+   "name": "Ruby Deposit",
+   "category": "Mineral & Ore Blocks",
+   "render": "cube",
+   "faces": [
+    "all"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/ruby_deposit.png",
+    "blocks/icons/ruby_deposit_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "quartz_deposit",
+   "type": "block",
+   "name": "Quartz Deposit",
+   "category": "Mineral & Ore Blocks",
+   "render": "cube",
+   "faces": [
+    "all"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/quartz_deposit.png",
+    "blocks/icons/quartz_deposit_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "volcanic_core",
+   "type": "block",
+   "name": "Volcanic Core",
+   "category": "Mineral & Ore Blocks",
+   "render": "cube",
+   "faces": [
+    "all"
+   ],
+   "animated": true,
+   "frames": 4,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/volcanic_core.png",
+    "blocks/anim/volcanic_core_anim.png",
+    "blocks/icons/volcanic_core_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "oak_planks",
+   "type": "block",
+   "name": "Oak Planks",
+   "category": "Building Blocks",
+   "render": "cube",
+   "faces": [
+    "all"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": true,
+   "size": "16x16",
+   "files": [
+    "blocks/oak_planks.png",
+    "blocks/icons/oak_planks_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "pine_planks",
+   "type": "block",
+   "name": "Frostpine Planks",
+   "category": "Building Blocks",
+   "render": "cube",
+   "faces": [
+    "all"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/pine_planks.png",
+    "blocks/icons/pine_planks_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "amber_planks",
+   "type": "block",
+   "name": "Amberwood Planks",
+   "category": "Building Blocks",
+   "render": "cube",
+   "faces": [
+    "all"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/amber_planks.png",
+    "blocks/icons/amber_planks_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "stone_bricks",
+   "type": "block",
+   "name": "Stone Bricks",
+   "category": "Building Blocks",
+   "render": "cube",
+   "faces": [
+    "all"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": true,
+   "size": "16x16",
+   "files": [
+    "blocks/stone_bricks.png",
+    "blocks/icons/stone_bricks_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "mossy_bricks",
+   "type": "block",
+   "name": "Mossy Bricks",
+   "category": "Building Blocks",
+   "render": "cube",
+   "faces": [
+    "all"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/mossy_bricks.png",
+    "blocks/icons/mossy_bricks_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "fired_bricks",
+   "type": "block",
+   "name": "Fired Bricks",
+   "category": "Building Blocks",
+   "render": "cube",
+   "faces": [
+    "all"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/fired_bricks.png",
+    "blocks/icons/fired_bricks_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "sandstone",
+   "type": "block",
+   "name": "Sandstone",
+   "category": "Building Blocks",
+   "render": "cube",
+   "faces": [
+    "bottom",
+    "side",
+    "top"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/sandstone_top.png",
+    "blocks/sandstone_side.png",
+    "blocks/sandstone_bottom.png",
+    "blocks/icons/sandstone_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "polished_stone",
+   "type": "block",
+   "name": "Polished Stone",
+   "category": "Building Blocks",
+   "render": "cube",
+   "faces": [
+    "all"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/polished_stone.png",
+    "blocks/icons/polished_stone_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "clear_glass",
+   "type": "block",
+   "name": "Clear Glass",
+   "category": "Building Blocks",
+   "render": "cutout",
+   "faces": [
+    "all"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": true,
+   "size": "16x16",
+   "files": [
+    "blocks/clear_glass.png",
+    "blocks/icons/clear_glass_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "tinted_glass",
+   "type": "block",
+   "name": "Tinted Glass",
+   "category": "Building Blocks",
+   "render": "cutout",
+   "faces": [
+    "all"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/tinted_glass.png",
+    "blocks/icons/tinted_glass_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "marble",
+   "type": "block",
+   "name": "Marble",
+   "category": "Building Blocks",
+   "render": "cube",
+   "faces": [
+    "all"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/marble.png",
+    "blocks/icons/marble_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "luminite_glass",
+   "type": "block",
+   "name": "Luminite Glass",
+   "category": "Building Blocks",
+   "render": "cutout",
+   "faces": [
+    "all"
+   ],
+   "animated": true,
+   "frames": 4,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/luminite_glass.png",
+    "blocks/anim/luminite_glass_anim.png",
+    "blocks/icons/luminite_glass_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "workbench",
+   "type": "block",
+   "name": "Workbench",
+   "category": "Functional Blocks",
+   "render": "cube",
+   "faces": [
+    "bottom",
+    "side",
+    "top"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/workbench_top.png",
+    "blocks/workbench_side.png",
+    "blocks/workbench_bottom.png",
+    "blocks/icons/workbench_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "stone_furnace",
+   "type": "block",
+   "name": "Stone Furnace",
+   "category": "Functional Blocks",
+   "render": "cube",
+   "faces": [
+    "bottom",
+    "front",
+    "front_on",
+    "side",
+    "top"
+   ],
+   "animated": true,
+   "frames": 4,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/stone_furnace_top.png",
+    "blocks/anim/stone_furnace_top_anim.png",
+    "blocks/stone_furnace_side.png",
+    "blocks/anim/stone_furnace_side_anim.png",
+    "blocks/stone_furnace_bottom.png",
+    "blocks/anim/stone_furnace_bottom_anim.png",
+    "blocks/stone_furnace_front.png",
+    "blocks/anim/stone_furnace_front_anim.png",
+    "blocks/stone_furnace_front_on.png",
+    "blocks/anim/stone_furnace_front_on_anim.png",
+    "blocks/icons/stone_furnace_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "storage_crate",
+   "type": "block",
+   "name": "Storage Crate",
+   "category": "Functional Blocks",
+   "render": "cube",
+   "faces": [
+    "bottom",
+    "side",
+    "top"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/storage_crate_top.png",
+    "blocks/storage_crate_side.png",
+    "blocks/storage_crate_bottom.png",
+    "blocks/icons/storage_crate_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "oak_door",
+   "type": "block",
+   "name": "Oak Door",
+   "category": "Functional Blocks",
+   "render": "door",
+   "faces": [
+    "door_bottom",
+    "door_top"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/oak_door_door_top.png",
+    "blocks/oak_door_door_bottom.png",
+    "blocks/icons/oak_door_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "reinforced_door",
+   "type": "block",
+   "name": "Reinforced Door",
+   "category": "Functional Blocks",
+   "render": "door",
+   "faces": [
+    "door_bottom",
+    "door_top"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/reinforced_door_door_top.png",
+    "blocks/reinforced_door_door_bottom.png",
+    "blocks/icons/reinforced_door_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "hatch",
+   "type": "block",
+   "name": "Wooden Hatch",
+   "category": "Functional Blocks",
+   "render": "cutout",
+   "faces": [
+    "all"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/hatch.png",
+    "blocks/icons/hatch_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "ladder",
+   "type": "block",
+   "name": "Wooden Ladder",
+   "category": "Functional Blocks",
+   "render": "sprite",
+   "faces": [
+    "sprite"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/ladder_sprite.png",
+    "blocks/icons/ladder_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "torch",
+   "type": "block",
+   "name": "Torch",
+   "category": "Functional Blocks",
+   "render": "sprite",
+   "faces": [
+    "sprite"
+   ],
+   "animated": true,
+   "frames": 4,
+   "alpha_core": true,
+   "size": "16x16",
+   "files": [
+    "blocks/torch_sprite.png",
+    "blocks/anim/torch_sprite_anim.png",
+    "blocks/icons/torch_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "hanging_lantern",
+   "type": "block",
+   "name": "Hanging Lantern",
+   "category": "Functional Blocks",
+   "render": "sprite",
+   "faces": [
+    "sprite"
+   ],
+   "animated": true,
+   "frames": 4,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/hanging_lantern_sprite.png",
+    "blocks/anim/hanging_lantern_sprite_anim.png",
+    "blocks/icons/hanging_lantern_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "luminite_lamp",
+   "type": "block",
+   "name": "Luminite Lamp",
+   "category": "Functional Blocks",
+   "render": "cube",
+   "faces": [
+    "all"
+   ],
+   "animated": true,
+   "frames": 4,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/luminite_lamp.png",
+    "blocks/anim/luminite_lamp_anim.png",
+    "blocks/icons/luminite_lamp_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "bed",
+   "type": "block",
+   "name": "Simple Bed",
+   "category": "Functional Blocks",
+   "render": "cube",
+   "faces": [
+    "bottom",
+    "side",
+    "top"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/bed_top.png",
+    "blocks/bed_side.png",
+    "blocks/bed_bottom.png",
+    "blocks/icons/bed_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "rain_collector",
+   "type": "block",
+   "name": "Rain Collector",
+   "category": "Functional Blocks",
+   "render": "cube",
+   "faces": [
+    "bottom",
+    "side",
+    "top"
+   ],
+   "animated": true,
+   "frames": 4,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/rain_collector_top.png",
+    "blocks/anim/rain_collector_top_anim.png",
+    "blocks/rain_collector_side.png",
+    "blocks/anim/rain_collector_side_anim.png",
+    "blocks/rain_collector_bottom.png",
+    "blocks/anim/rain_collector_bottom_anim.png",
+    "blocks/icons/rain_collector_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "garden_plot",
+   "type": "block",
+   "name": "Garden Plot",
+   "category": "Functional Blocks",
+   "render": "cube",
+   "faces": [
+    "bottom",
+    "side",
+    "top"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/garden_plot_top.png",
+    "blocks/garden_plot_side.png",
+    "blocks/garden_plot_bottom.png",
+    "blocks/icons/garden_plot_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "compost_bin",
+   "type": "block",
+   "name": "Compost Bin",
+   "category": "Functional Blocks",
+   "render": "cube",
+   "faces": [
+    "bottom",
+    "side",
+    "top"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/compost_bin_top.png",
+    "blocks/compost_bin_side.png",
+    "blocks/compost_bin_bottom.png",
+    "blocks/icons/compost_bin_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "echo_stone",
+   "type": "block",
+   "name": "Echo Stone",
+   "category": "Special Blocks \u2014 Identitas VoxelNest",
+   "render": "cube",
+   "faces": [
+    "all"
+   ],
+   "animated": true,
+   "frames": 4,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/echo_stone.png",
+    "blocks/anim/echo_stone_anim.png",
+    "blocks/icons/echo_stone_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "glow_moss",
+   "type": "block",
+   "name": "Glow Moss",
+   "category": "Special Blocks \u2014 Identitas VoxelNest",
+   "render": "cube",
+   "faces": [
+    "all"
+   ],
+   "animated": true,
+   "frames": 4,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/glow_moss.png",
+    "blocks/anim/glow_moss_anim.png",
+    "blocks/icons/glow_moss_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "living_root",
+   "type": "block",
+   "name": "Living Root",
+   "category": "Special Blocks \u2014 Identitas VoxelNest",
+   "render": "cube",
+   "faces": [
+    "all"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/living_root.png",
+    "blocks/icons/living_root_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "thermal_rock",
+   "type": "block",
+   "name": "Thermal Rock",
+   "category": "Special Blocks \u2014 Identitas VoxelNest",
+   "render": "cube",
+   "faces": [
+    "all"
+   ],
+   "animated": true,
+   "frames": 4,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/thermal_rock.png",
+    "blocks/anim/thermal_rock_anim.png",
+    "blocks/icons/thermal_rock_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "wind_chime",
+   "type": "block",
+   "name": "Wind Chime",
+   "category": "Special Blocks \u2014 Identitas VoxelNest",
+   "render": "sprite",
+   "faces": [
+    "sprite"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/wind_chime_sprite.png",
+    "blocks/icons/wind_chime_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "memory_crystal",
+   "type": "block",
+   "name": "Memory Crystal",
+   "category": "Special Blocks \u2014 Identitas VoxelNest",
+   "render": "cube",
+   "faces": [
+    "all"
+   ],
+   "animated": true,
+   "frames": 4,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/memory_crystal.png",
+    "blocks/anim/memory_crystal_anim.png",
+    "blocks/icons/memory_crystal_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "soft_moss",
+   "type": "block",
+   "name": "Soft Moss",
+   "category": "Special Blocks \u2014 Identitas VoxelNest",
+   "render": "cube",
+   "faces": [
+    "all"
+   ],
+   "animated": false,
+   "frames": 1,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/soft_moss.png",
+    "blocks/icons/soft_moss_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "pulse_crystal",
+   "type": "block",
+   "name": "Pulse Crystal",
+   "category": "Special Blocks \u2014 Identitas VoxelNest",
+   "render": "cube",
+   "faces": [
+    "all"
+   ],
+   "animated": true,
+   "frames": 4,
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "blocks/pulse_crystal.png",
+    "blocks/anim/pulse_crystal_anim.png",
+    "blocks/icons/pulse_crystal_icon.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "oak_log_item",
+   "type": "item",
+   "name": "Oak Log",
+   "category": "Raw Materials",
+   "alpha_core": true,
+   "size": "16x16",
+   "files": [
+    "items/oak_log_item.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "stick",
+   "type": "item",
+   "name": "Stick",
+   "category": "Raw Materials",
+   "alpha_core": true,
+   "size": "16x16",
+   "files": [
+    "items/stick.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "coal",
+   "type": "item",
+   "name": "Coal",
+   "category": "Raw Materials",
+   "alpha_core": true,
+   "size": "16x16",
+   "files": [
+    "items/coal.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "copper_ingot",
+   "type": "item",
+   "name": "Copper Ingot",
+   "category": "Raw Materials",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/copper_ingot.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "iron_ingot",
+   "type": "item",
+   "name": "Iron Ingot",
+   "category": "Raw Materials",
+   "alpha_core": true,
+   "size": "16x16",
+   "files": [
+    "items/iron_ingot.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "gold_ingot",
+   "type": "item",
+   "name": "Gold Ingot",
+   "category": "Raw Materials",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/gold_ingot.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "iron_ore_item",
+   "type": "item",
+   "name": "Iron Ore",
+   "category": "Raw Materials",
+   "alpha_core": true,
+   "size": "16x16",
+   "files": [
+    "items/iron_ore_item.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "quartz",
+   "type": "item",
+   "name": "Quartz",
+   "category": "Raw Materials",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/quartz.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "luminite_shard",
+   "type": "item",
+   "name": "Luminite Shard",
+   "category": "Raw Materials",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/luminite_shard.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "amber_gem",
+   "type": "item",
+   "name": "Amber Gem",
+   "category": "Raw Materials",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/amber_gem.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "clay_lump",
+   "type": "item",
+   "name": "Clay Lump",
+   "category": "Raw Materials",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/clay_lump.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "flint",
+   "type": "item",
+   "name": "Flint",
+   "category": "Raw Materials",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/flint.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "fiber",
+   "type": "item",
+   "name": "Fiber",
+   "category": "Raw Materials",
+   "alpha_core": true,
+   "size": "16x16",
+   "files": [
+    "items/fiber.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "leather",
+   "type": "item",
+   "name": "Leather",
+   "category": "Raw Materials",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/leather.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "feather",
+   "type": "item",
+   "name": "Feather",
+   "category": "Raw Materials",
+   "alpha_core": true,
+   "size": "16x16",
+   "files": [
+    "items/feather.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "bone",
+   "type": "item",
+   "name": "Bone",
+   "category": "Raw Materials",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/bone.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "wooden_pickaxe",
+   "type": "item",
+   "name": "Wooden Pickaxe",
+   "category": "Tools",
+   "alpha_core": true,
+   "size": "16x16",
+   "files": [
+    "items/wooden_pickaxe.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "wooden_axe",
+   "type": "item",
+   "name": "Wooden Axe",
+   "category": "Tools",
+   "alpha_core": true,
+   "size": "16x16",
+   "files": [
+    "items/wooden_axe.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "wooden_shovel",
+   "type": "item",
+   "name": "Wooden Shovel",
+   "category": "Tools",
+   "alpha_core": true,
+   "size": "16x16",
+   "files": [
+    "items/wooden_shovel.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "wooden_hoe",
+   "type": "item",
+   "name": "Wooden Hoe",
+   "category": "Tools",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/wooden_hoe.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "stone_pickaxe",
+   "type": "item",
+   "name": "Stone Pickaxe",
+   "category": "Tools",
+   "alpha_core": true,
+   "size": "16x16",
+   "files": [
+    "items/stone_pickaxe.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "stone_axe",
+   "type": "item",
+   "name": "Stone Axe",
+   "category": "Tools",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/stone_axe.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "stone_shovel",
+   "type": "item",
+   "name": "Stone Shovel",
+   "category": "Tools",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/stone_shovel.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "stone_hoe",
+   "type": "item",
+   "name": "Stone Hoe",
+   "category": "Tools",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/stone_hoe.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "iron_pickaxe",
+   "type": "item",
+   "name": "Iron Pickaxe",
+   "category": "Tools",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/iron_pickaxe.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "iron_axe",
+   "type": "item",
+   "name": "Iron Axe",
+   "category": "Tools",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/iron_axe.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "iron_shovel",
+   "type": "item",
+   "name": "Iron Shovel",
+   "category": "Tools",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/iron_shovel.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "iron_hoe",
+   "type": "item",
+   "name": "Iron Hoe",
+   "category": "Tools",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/iron_hoe.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "wooden_blade",
+   "type": "item",
+   "name": "Wooden Blade",
+   "category": "Combat Equipment",
+   "alpha_core": true,
+   "size": "16x16",
+   "files": [
+    "items/wooden_blade.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "stone_blade",
+   "type": "item",
+   "name": "Stone Blade",
+   "category": "Combat Equipment",
+   "alpha_core": true,
+   "size": "16x16",
+   "files": [
+    "items/stone_blade.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "iron_blade",
+   "type": "item",
+   "name": "Iron Blade",
+   "category": "Combat Equipment",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/iron_blade.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "hunting_bow",
+   "type": "item",
+   "name": "Hunting Bow",
+   "category": "Combat Equipment",
+   "alpha_core": true,
+   "size": "16x16",
+   "files": [
+    "items/hunting_bow.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "stone_bolt",
+   "type": "item",
+   "name": "Stone Bolt",
+   "category": "Combat Equipment",
+   "alpha_core": true,
+   "size": "16x16",
+   "files": [
+    "items/stone_bolt.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "wooden_shield",
+   "type": "item",
+   "name": "Wooden Shield",
+   "category": "Combat Equipment",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/wooden_shield.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "iron_shield",
+   "type": "item",
+   "name": "Iron Shield",
+   "category": "Combat Equipment",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/iron_shield.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "leather_cap",
+   "type": "item",
+   "name": "Leather Cap",
+   "category": "Armor",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/leather_cap.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "leather_tunic",
+   "type": "item",
+   "name": "Leather Tunic",
+   "category": "Armor",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/leather_tunic.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "leather_pants",
+   "type": "item",
+   "name": "Leather Pants",
+   "category": "Armor",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/leather_pants.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "leather_boots",
+   "type": "item",
+   "name": "Leather Boots",
+   "category": "Armor",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/leather_boots.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "iron_helmet",
+   "type": "item",
+   "name": "Iron Helmet",
+   "category": "Armor",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/iron_helmet.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "iron_chestplate",
+   "type": "item",
+   "name": "Iron Chestplate",
+   "category": "Armor",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/iron_chestplate.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "iron_leggings",
+   "type": "item",
+   "name": "Iron Leggings",
+   "category": "Armor",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/iron_leggings.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "iron_boots",
+   "type": "item",
+   "name": "Iron Boots",
+   "category": "Armor",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/iron_boots.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "apple",
+   "type": "item",
+   "name": "Apple",
+   "category": "Food & Consumables",
+   "alpha_core": true,
+   "size": "16x16",
+   "files": [
+    "items/apple.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "wild_berries",
+   "type": "item",
+   "name": "Wild Berries",
+   "category": "Food & Consumables",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/wild_berries.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "bread",
+   "type": "item",
+   "name": "Bread",
+   "category": "Food & Consumables",
+   "alpha_core": true,
+   "size": "16x16",
+   "files": [
+    "items/bread.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "carrot",
+   "type": "item",
+   "name": "Carrot",
+   "category": "Food & Consumables",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/carrot.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "raw_meat",
+   "type": "item",
+   "name": "Raw Meat",
+   "category": "Food & Consumables",
+   "alpha_core": true,
+   "size": "16x16",
+   "files": [
+    "items/raw_meat.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "cooked_meat",
+   "type": "item",
+   "name": "Cooked Meat",
+   "category": "Food & Consumables",
+   "alpha_core": true,
+   "size": "16x16",
+   "files": [
+    "items/cooked_meat.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "mushroom_stew",
+   "type": "item",
+   "name": "Mushroom Stew",
+   "category": "Food & Consumables",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/mushroom_stew.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "dried_fruit",
+   "type": "item",
+   "name": "Dried Fruit",
+   "category": "Food & Consumables",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/dried_fruit.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "fresh_water",
+   "type": "item",
+   "name": "Fresh Water",
+   "category": "Food & Consumables",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/fresh_water.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "herbal_tea",
+   "type": "item",
+   "name": "Herbal Tea",
+   "category": "Food & Consumables",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/herbal_tea.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "wheat_seeds",
+   "type": "item",
+   "name": "Wheat Seeds",
+   "category": "Farming Items",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/wheat_seeds.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "carrot_seeds",
+   "type": "item",
+   "name": "Carrot Seeds",
+   "category": "Farming Items",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/carrot_seeds.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "berry_seeds",
+   "type": "item",
+   "name": "Berry Seeds",
+   "category": "Farming Items",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/berry_seeds.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "oak_sapling",
+   "type": "item",
+   "name": "Oak Sapling",
+   "category": "Farming Items",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/oak_sapling.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "pine_sapling",
+   "type": "item",
+   "name": "Pine Sapling",
+   "category": "Farming Items",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/pine_sapling.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "bone_meal",
+   "type": "item",
+   "name": "Bone Meal",
+   "category": "Farming Items",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/bone_meal.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "organic_fertilizer",
+   "type": "item",
+   "name": "Organic Fertilizer",
+   "category": "Farming Items",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/organic_fertilizer.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "water_bucket",
+   "type": "item",
+   "name": "Water Bucket",
+   "category": "Farming Items",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/water_bucket.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "compass",
+   "type": "item",
+   "name": "Compass",
+   "category": "Utility Items",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/compass.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "map_fragment",
+   "type": "item",
+   "name": "Map Fragment",
+   "category": "Utility Items",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/map_fragment.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "pocket_clock",
+   "type": "item",
+   "name": "Pocket Clock",
+   "category": "Utility Items",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/pocket_clock.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "portable_lantern",
+   "type": "item",
+   "name": "Portable Lantern",
+   "category": "Utility Items",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/portable_lantern.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "rope",
+   "type": "item",
+   "name": "Rope",
+   "category": "Utility Items",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/rope.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "repair_kit",
+   "type": "item",
+   "name": "Repair Kit",
+   "category": "Utility Items",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/repair_kit.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "seed_pouch",
+   "type": "item",
+   "name": "Seed Pouch",
+   "category": "Utility Items",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/seed_pouch.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "creature_lure",
+   "type": "item",
+   "name": "Creature Lure",
+   "category": "Utility Items",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/creature_lure.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "torch_item",
+   "type": "item",
+   "name": "Torch Item",
+   "category": "Mob Drops / Misc",
+   "alpha_core": true,
+   "size": "16x16",
+   "files": [
+    "items/torch_item.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "egg",
+   "type": "item",
+   "name": "Egg",
+   "category": "Mob Drops / Misc",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/egg.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "hide",
+   "type": "item",
+   "name": "Hide",
+   "category": "Mob Drops / Misc",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/hide.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "wool",
+   "type": "item",
+   "name": "Wool",
+   "category": "Mob Drops / Misc",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/wool.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "nectar",
+   "type": "item",
+   "name": "Nectar",
+   "category": "Mob Drops / Misc",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/nectar.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "stone_fragment",
+   "type": "item",
+   "name": "Stone Fragment",
+   "category": "Mob Drops / Misc",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/stone_fragment.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "shell_plate",
+   "type": "item",
+   "name": "Shell Plate",
+   "category": "Mob Drops / Misc",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/shell_plate.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "hollow_fragment",
+   "type": "item",
+   "name": "Hollow Fragment",
+   "category": "Mob Drops / Misc",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/hollow_fragment.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "thorn_fragment",
+   "type": "item",
+   "name": "Thorn Fragment",
+   "category": "Mob Drops / Misc",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/thorn_fragment.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "cave_hide",
+   "type": "item",
+   "name": "Cave Hide",
+   "category": "Mob Drops / Misc",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/cave_hide.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "dark_crystal_fragment",
+   "type": "item",
+   "name": "Dark Crystal Fragment",
+   "category": "Mob Drops / Misc",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/dark_crystal_fragment.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "ember_gel",
+   "type": "item",
+   "name": "Ember Gel",
+   "category": "Mob Drops / Misc",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/ember_gel.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "thermal_fragment",
+   "type": "item",
+   "name": "Thermal Fragment",
+   "category": "Mob Drops / Misc",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/thermal_fragment.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "howler_fang",
+   "type": "item",
+   "name": "Howler Fang",
+   "category": "Mob Drops / Misc",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/howler_fang.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "dark_fiber",
+   "type": "item",
+   "name": "Dark Fiber",
+   "category": "Mob Drops / Misc",
+   "alpha_core": false,
+   "size": "16x16",
+   "files": [
+    "items/dark_fiber.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "meadow_deer",
+   "type": "mob",
+   "name": "Meadow Deer",
+   "category": "Passive",
+   "habitat": "Plains, Forest",
+   "alpha_core": true,
+   "voxel_count": 752,
+   "size_voxels": {
+    "width": 6,
+    "height": 27,
+    "length": 21
+   },
+   "hitbox_blocks": {
+    "width": 0.375,
+    "height": 1.688,
+    "length": 1.312
+   },
+   "files": [
+    "mobs/meadow_deer_preview.png",
+    "mobs/meadow_deer_views_4dir.png",
+    "mobs/meadow_deer_walk_sheet.png",
+    "mobs/meadow_deer_turntable.gif",
+    "mobs/meadow_deer_portrait.png",
+    "mobs/meadow_deer.vox",
+    "mobs/meadow_deer_model.json",
+    "mobs/meadow_deer_skin.png",
+    "mobs/meadow_deer_emissive.png",
+    "mobs/meadow_deer.glb",
+    "mobs/meadow_deer.obj",
+    "mobs/meadow_deer.mtl",
+    "mobs/meadow_deer_textured_preview.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "cluckbird",
+   "type": "mob",
+   "name": "Cluckbird",
+   "category": "Passive",
+   "habitat": "Plains, Forest",
+   "alpha_core": true,
+   "voxel_count": 448,
+   "size_voxels": {
+    "width": 8,
+    "height": 17,
+    "length": 14
+   },
+   "hitbox_blocks": {
+    "width": 0.5,
+    "height": 1.062,
+    "length": 0.875
+   },
+   "files": [
+    "mobs/cluckbird_preview.png",
+    "mobs/cluckbird_views_4dir.png",
+    "mobs/cluckbird_walk_sheet.png",
+    "mobs/cluckbird_turntable.gif",
+    "mobs/cluckbird_portrait.png",
+    "mobs/cluckbird.vox",
+    "mobs/cluckbird_model.json",
+    "mobs/cluckbird_skin.png",
+    "mobs/cluckbird_emissive.png",
+    "mobs/cluckbird.glb",
+    "mobs/cluckbird.obj",
+    "mobs/cluckbird.mtl",
+    "mobs/cluckbird_textured_preview.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "woolly_sheep",
+   "type": "mob",
+   "name": "Woolly Sheep",
+   "category": "Passive",
+   "habitat": "Plains, Mountain",
+   "alpha_core": false,
+   "voxel_count": 1000,
+   "size_voxels": {
+    "width": 8,
+    "height": 15,
+    "length": 19
+   },
+   "hitbox_blocks": {
+    "width": 0.5,
+    "height": 0.938,
+    "length": 1.188
+   },
+   "files": [
+    "mobs/woolly_sheep_preview.png",
+    "mobs/woolly_sheep_views_4dir.png",
+    "mobs/woolly_sheep_walk_sheet.png",
+    "mobs/woolly_sheep_turntable.gif",
+    "mobs/woolly_sheep_portrait.png",
+    "mobs/woolly_sheep.vox",
+    "mobs/woolly_sheep_model.json",
+    "mobs/woolly_sheep_skin.png",
+    "mobs/woolly_sheep_emissive.png",
+    "mobs/woolly_sheep.glb",
+    "mobs/woolly_sheep.obj",
+    "mobs/woolly_sheep.mtl",
+    "mobs/woolly_sheep_textured_preview.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "burrow_rabbit",
+   "type": "mob",
+   "name": "Burrow Rabbit",
+   "category": "Passive",
+   "habitat": "Plains, Desert, Forest",
+   "alpha_core": false,
+   "voxel_count": 228,
+   "size_voxels": {
+    "width": 6,
+    "height": 13,
+    "length": 12
+   },
+   "hitbox_blocks": {
+    "width": 0.375,
+    "height": 0.812,
+    "length": 0.75
+   },
+   "files": [
+    "mobs/burrow_rabbit_preview.png",
+    "mobs/burrow_rabbit_views_4dir.png",
+    "mobs/burrow_rabbit_walk_sheet.png",
+    "mobs/burrow_rabbit_turntable.gif",
+    "mobs/burrow_rabbit_portrait.png",
+    "mobs/burrow_rabbit.vox",
+    "mobs/burrow_rabbit_model.json",
+    "mobs/burrow_rabbit_skin.png",
+    "mobs/burrow_rabbit_emissive.png",
+    "mobs/burrow_rabbit.glb",
+    "mobs/burrow_rabbit.obj",
+    "mobs/burrow_rabbit.mtl",
+    "mobs/burrow_rabbit_textured_preview.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "pond_duck",
+   "type": "mob",
+   "name": "Pond Duck",
+   "category": "Passive",
+   "habitat": "Area perairan dan tepi danau",
+   "alpha_core": false,
+   "voxel_count": 402,
+   "size_voxels": {
+    "width": 8,
+    "height": 14,
+    "length": 15
+   },
+   "hitbox_blocks": {
+    "width": 0.5,
+    "height": 0.875,
+    "length": 0.938
+   },
+   "files": [
+    "mobs/pond_duck_preview.png",
+    "mobs/pond_duck_views_4dir.png",
+    "mobs/pond_duck_walk_sheet.png",
+    "mobs/pond_duck_turntable.gif",
+    "mobs/pond_duck_portrait.png",
+    "mobs/pond_duck.vox",
+    "mobs/pond_duck_model.json",
+    "mobs/pond_duck_skin.png",
+    "mobs/pond_duck_emissive.png",
+    "mobs/pond_duck.glb",
+    "mobs/pond_duck.obj",
+    "mobs/pond_duck.mtl",
+    "mobs/pond_duck_textured_preview.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "timber_bear",
+   "type": "mob",
+   "name": "Timber Bear",
+   "category": "Neutral / Defensive",
+   "habitat": "Forest, Mountain",
+   "alpha_core": true,
+   "voxel_count": 2808,
+   "size_voxels": {
+    "width": 12,
+    "height": 23,
+    "length": 26
+   },
+   "hitbox_blocks": {
+    "width": 0.75,
+    "height": 1.438,
+    "length": 1.625
+   },
+   "files": [
+    "mobs/timber_bear_preview.png",
+    "mobs/timber_bear_views_4dir.png",
+    "mobs/timber_bear_walk_sheet.png",
+    "mobs/timber_bear_turntable.gif",
+    "mobs/timber_bear_portrait.png",
+    "mobs/timber_bear.vox",
+    "mobs/timber_bear_model.json",
+    "mobs/timber_bear_skin.png",
+    "mobs/timber_bear_emissive.png",
+    "mobs/timber_bear.glb",
+    "mobs/timber_bear.obj",
+    "mobs/timber_bear.mtl",
+    "mobs/timber_bear_textured_preview.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "dusk_wolf",
+   "type": "mob",
+   "name": "Dusk Wolf",
+   "category": "Neutral / Social",
+   "habitat": "Forest, Plains, Mountain",
+   "alpha_core": false,
+   "voxel_count": 684,
+   "size_voxels": {
+    "width": 6,
+    "height": 20,
+    "length": 23
+   },
+   "hitbox_blocks": {
+    "width": 0.375,
+    "height": 1.25,
+    "length": 1.438
+   },
+   "files": [
+    "mobs/dusk_wolf_preview.png",
+    "mobs/dusk_wolf_views_4dir.png",
+    "mobs/dusk_wolf_walk_sheet.png",
+    "mobs/dusk_wolf_turntable.gif",
+    "mobs/dusk_wolf_portrait.png",
+    "mobs/dusk_wolf.vox",
+    "mobs/dusk_wolf_model.json",
+    "mobs/dusk_wolf_skin.png",
+    "mobs/dusk_wolf_emissive.png",
+    "mobs/dusk_wolf.glb",
+    "mobs/dusk_wolf.obj",
+    "mobs/dusk_wolf.mtl",
+    "mobs/dusk_wolf_textured_preview.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "amber_bee",
+   "type": "mob",
+   "name": "Amber Bee",
+   "category": "Neutral",
+   "habitat": "Forest, Plains",
+   "alpha_core": false,
+   "voxel_count": 164,
+   "size_voxels": {
+    "width": 8,
+    "height": 7,
+    "length": 10
+   },
+   "hitbox_blocks": {
+    "width": 0.5,
+    "height": 0.438,
+    "length": 0.625
+   },
+   "files": [
+    "mobs/amber_bee_preview.png",
+    "mobs/amber_bee_views_4dir.png",
+    "mobs/amber_bee_walk_sheet.png",
+    "mobs/amber_bee_turntable.gif",
+    "mobs/amber_bee_portrait.png",
+    "mobs/amber_bee.vox",
+    "mobs/amber_bee_model.json",
+    "mobs/amber_bee_skin.png",
+    "mobs/amber_bee_emissive.png",
+    "mobs/amber_bee.glb",
+    "mobs/amber_bee.obj",
+    "mobs/amber_bee.mtl",
+    "mobs/amber_bee_textured_preview.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "cave_bat",
+   "type": "mob",
+   "name": "Cave Bat",
+   "category": "Neutral",
+   "habitat": "Cave, Deep Forest",
+   "alpha_core": false,
+   "voxel_count": 88,
+   "size_voxels": {
+    "width": 18,
+    "height": 6,
+    "length": 6
+   },
+   "hitbox_blocks": {
+    "width": 1.125,
+    "height": 0.375,
+    "length": 0.375
+   },
+   "files": [
+    "mobs/cave_bat_preview.png",
+    "mobs/cave_bat_views_4dir.png",
+    "mobs/cave_bat_walk_sheet.png",
+    "mobs/cave_bat_turntable.gif",
+    "mobs/cave_bat_portrait.png",
+    "mobs/cave_bat.vox",
+    "mobs/cave_bat_model.json",
+    "mobs/cave_bat_skin.png",
+    "mobs/cave_bat_emissive.png",
+    "mobs/cave_bat.glb",
+    "mobs/cave_bat.obj",
+    "mobs/cave_bat.mtl",
+    "mobs/cave_bat_textured_preview.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "stone_turtle",
+   "type": "mob",
+   "name": "Stone Turtle",
+   "category": "Neutral / Passive",
+   "habitat": "Mountain, Riverbank",
+   "alpha_core": false,
+   "voxel_count": 1048,
+   "size_voxels": {
+    "width": 12,
+    "height": 9,
+    "length": 20
+   },
+   "hitbox_blocks": {
+    "width": 0.75,
+    "height": 0.562,
+    "length": 1.25
+   },
+   "files": [
+    "mobs/stone_turtle_preview.png",
+    "mobs/stone_turtle_views_4dir.png",
+    "mobs/stone_turtle_walk_sheet.png",
+    "mobs/stone_turtle_turntable.gif",
+    "mobs/stone_turtle_portrait.png",
+    "mobs/stone_turtle.vox",
+    "mobs/stone_turtle_model.json",
+    "mobs/stone_turtle_skin.png",
+    "mobs/stone_turtle_emissive.png",
+    "mobs/stone_turtle.glb",
+    "mobs/stone_turtle.obj",
+    "mobs/stone_turtle.mtl",
+    "mobs/stone_turtle_textured_preview.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "hollow_walker",
+   "type": "mob",
+   "name": "Hollow Walker",
+   "category": "Hostile / Persistent",
+   "habitat": "Plains, Forest, area gelap",
+   "alpha_core": true,
+   "voxel_count": 607,
+   "size_voxels": {
+    "width": 12,
+    "height": 28,
+    "length": 6
+   },
+   "hitbox_blocks": {
+    "width": 0.75,
+    "height": 1.75,
+    "length": 0.375
+   },
+   "files": [
+    "mobs/hollow_walker_preview.png",
+    "mobs/hollow_walker_views_4dir.png",
+    "mobs/hollow_walker_walk_sheet.png",
+    "mobs/hollow_walker_turntable.gif",
+    "mobs/hollow_walker_portrait.png",
+    "mobs/hollow_walker.vox",
+    "mobs/hollow_walker_model.json",
+    "mobs/hollow_walker_skin.png",
+    "mobs/hollow_walker_emissive.png",
+    "mobs/hollow_walker.glb",
+    "mobs/hollow_walker.obj",
+    "mobs/hollow_walker.mtl",
+    "mobs/hollow_walker_textured_preview.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "thorn_crawler",
+   "type": "mob",
+   "name": "Thorn Crawler",
+   "category": "Hostile / Agile",
+   "habitat": "Forest, Cave",
+   "alpha_core": true,
+   "voxel_count": 377,
+   "size_voxels": {
+    "width": 12,
+    "height": 8,
+    "length": 22
+   },
+   "hitbox_blocks": {
+    "width": 0.75,
+    "height": 0.5,
+    "length": 1.375
+   },
+   "files": [
+    "mobs/thorn_crawler_preview.png",
+    "mobs/thorn_crawler_views_4dir.png",
+    "mobs/thorn_crawler_walk_sheet.png",
+    "mobs/thorn_crawler_turntable.gif",
+    "mobs/thorn_crawler_portrait.png",
+    "mobs/thorn_crawler.vox",
+    "mobs/thorn_crawler_model.json",
+    "mobs/thorn_crawler_skin.png",
+    "mobs/thorn_crawler_emissive.png",
+    "mobs/thorn_crawler.glb",
+    "mobs/thorn_crawler.obj",
+    "mobs/thorn_crawler.mtl",
+    "mobs/thorn_crawler_textured_preview.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "bone_ranger",
+   "type": "mob",
+   "name": "Bone Ranger",
+   "category": "Hostile / Tactical",
+   "habitat": "Mountain, Cave, area gelap.",
+   "alpha_core": false,
+   "voxel_count": 430,
+   "size_voxels": {
+    "width": 10,
+    "height": 25,
+    "length": 9
+   },
+   "hitbox_blocks": {
+    "width": 0.625,
+    "height": 1.562,
+    "length": 0.562
+   },
+   "files": [
+    "mobs/bone_ranger_preview.png",
+    "mobs/bone_ranger_views_4dir.png",
+    "mobs/bone_ranger_walk_sheet.png",
+    "mobs/bone_ranger_turntable.gif",
+    "mobs/bone_ranger_portrait.png",
+    "mobs/bone_ranger.vox",
+    "mobs/bone_ranger_model.json",
+    "mobs/bone_ranger_skin.png",
+    "mobs/bone_ranger_emissive.png",
+    "mobs/bone_ranger.glb",
+    "mobs/bone_ranger.obj",
+    "mobs/bone_ranger.mtl",
+    "mobs/bone_ranger_textured_preview.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "cave_stalker",
+   "type": "mob",
+   "name": "Cave Stalker",
+   "category": "Hostile / Cautious",
+   "habitat": "Deep Cave",
+   "alpha_core": false,
+   "voxel_count": 279,
+   "size_voxels": {
+    "width": 10,
+    "height": 10,
+    "length": 23
+   },
+   "hitbox_blocks": {
+    "width": 0.625,
+    "height": 0.625,
+    "length": 1.438
+   },
+   "files": [
+    "mobs/cave_stalker_preview.png",
+    "mobs/cave_stalker_views_4dir.png",
+    "mobs/cave_stalker_walk_sheet.png",
+    "mobs/cave_stalker_turntable.gif",
+    "mobs/cave_stalker_portrait.png",
+    "mobs/cave_stalker.vox",
+    "mobs/cave_stalker_model.json",
+    "mobs/cave_stalker_skin.png",
+    "mobs/cave_stalker_emissive.png",
+    "mobs/cave_stalker.glb",
+    "mobs/cave_stalker.obj",
+    "mobs/cave_stalker.mtl",
+    "mobs/cave_stalker_textured_preview.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "ember_slime",
+   "type": "mob",
+   "name": "Ember Slime",
+   "category": "Hostile / Bouncing",
+   "habitat": "Gua vulkanik atau area panas.",
+   "alpha_core": false,
+   "voxel_count": 900,
+   "size_voxels": {
+    "width": 10,
+    "height": 9,
+    "length": 10
+   },
+   "hitbox_blocks": {
+    "width": 0.625,
+    "height": 0.562,
+    "length": 0.625
+   },
+   "files": [
+    "mobs/ember_slime_preview.png",
+    "mobs/ember_slime_views_4dir.png",
+    "mobs/ember_slime_walk_sheet.png",
+    "mobs/ember_slime_turntable.gif",
+    "mobs/ember_slime_portrait.png",
+    "mobs/ember_slime.vox",
+    "mobs/ember_slime_model.json",
+    "mobs/ember_slime_skin.png",
+    "mobs/ember_slime_emissive.png",
+    "mobs/ember_slime.glb",
+    "mobs/ember_slime.obj",
+    "mobs/ember_slime.mtl",
+    "mobs/ember_slime_textured_preview.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  },
+  {
+   "id": "night_howler",
+   "type": "mob",
+   "name": "Night Howler",
+   "category": "Hostile / Sound Reactive",
+   "habitat": "Forest, Plains",
+   "alpha_core": false,
+   "voxel_count": 716,
+   "size_voxels": {
+    "width": 12,
+    "height": 30,
+    "length": 9
+   },
+   "hitbox_blocks": {
+    "width": 0.75,
+    "height": 1.875,
+    "length": 0.562
+   },
+   "files": [
+    "mobs/night_howler_preview.png",
+    "mobs/night_howler_views_4dir.png",
+    "mobs/night_howler_walk_sheet.png",
+    "mobs/night_howler_turntable.gif",
+    "mobs/night_howler_portrait.png",
+    "mobs/night_howler.vox",
+    "mobs/night_howler_model.json",
+    "mobs/night_howler_skin.png",
+    "mobs/night_howler_emissive.png",
+    "mobs/night_howler.glb",
+    "mobs/night_howler.obj",
+    "mobs/night_howler.mtl",
+    "mobs/night_howler_textured_preview.png"
+   ],
+   "version": "v01",
+   "status": "GENERATED",
+   "seed": 1337
+  }
+ ],
+ "counts": {
+  "block": 68,
+  "item": 84,
+  "mob": 16
+ }
+}

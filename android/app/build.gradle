@@ -1,0 +1,42 @@
+// Minimal Android app module that loads the Rust .so produced by cargo-ndk.
+// Use with a root settings.gradle / build.gradle as usual.
+
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.voxelnest.lite'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.voxelnest.lite"
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName "0.3.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    // jniLibs are filled by: cargo ndk -t arm64-v8a -o android/app/src/main/jniLibs build --release
+    sourceSets {
+        main {
+            jniLibs.srcDirs = ['src/main/jniLibs']
+        }
+    }
+}
+
+dependencies {
+    // Bevy on Android typically uses a thin Java/Kotlin activity that loads the native library.
+    // For a full production build, pair with bevy's android examples or cargo-apk.
+}

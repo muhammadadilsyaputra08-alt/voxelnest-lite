@@ -1,0 +1,455 @@
+{
+ "assets": [
+  {
+   "id": "meadow_deer",
+   "type": "rig",
+   "version": "v03",
+   "status": "GENERATED",
+   "clips": [
+    "idle",
+    "walk",
+    "run",
+    "eat",
+    "sleep",
+    "death"
+   ],
+   "files": {
+    "glb": "05_final/rigged/meadow_deer/meadow_deer_rigged.glb",
+    "anim_json": "05_final/rigged/meadow_deer/meadow_deer_anim.json",
+    "sheet": "05_final/anim_sprites/meadow_deer/meadow_deer_anim_sheet.png",
+    "gif": "05_final/anim_sprites/meadow_deer/meadow_deer_anim_preview.gif"
+   },
+   "bones": 11,
+   "boxes": 29
+  },
+  {
+   "id": "cluckbird",
+   "type": "rig",
+   "version": "v03",
+   "status": "GENERATED",
+   "clips": [
+    "idle",
+    "walk",
+    "run",
+    "eat",
+    "sleep",
+    "death"
+   ],
+   "files": {
+    "glb": "05_final/rigged/cluckbird/cluckbird_rigged.glb",
+    "anim_json": "05_final/rigged/cluckbird/cluckbird_anim.json",
+    "sheet": "05_final/anim_sprites/cluckbird/cluckbird_anim_sheet.png",
+    "gif": "05_final/anim_sprites/cluckbird/cluckbird_anim_preview.gif"
+   },
+   "bones": 8,
+   "boxes": 17
+  },
+  {
+   "id": "woolly_sheep",
+   "type": "rig",
+   "version": "v03",
+   "status": "GENERATED",
+   "clips": [
+    "idle",
+    "walk",
+    "run",
+    "eat",
+    "sleep",
+    "death"
+   ],
+   "files": {
+    "glb": "05_final/rigged/woolly_sheep/woolly_sheep_rigged.glb",
+    "anim_json": "05_final/rigged/woolly_sheep/woolly_sheep_anim.json",
+    "sheet": "05_final/anim_sprites/woolly_sheep/woolly_sheep_anim_sheet.png",
+    "gif": "05_final/anim_sprites/woolly_sheep/woolly_sheep_anim_preview.gif"
+   },
+   "bones": 8,
+   "boxes": 18
+  },
+  {
+   "id": "burrow_rabbit",
+   "type": "rig",
+   "version": "v03",
+   "status": "GENERATED",
+   "clips": [
+    "idle",
+    "walk",
+    "run",
+    "eat",
+    "sleep",
+    "death"
+   ],
+   "files": {
+    "glb": "05_final/rigged/burrow_rabbit/burrow_rabbit_rigged.glb",
+    "anim_json": "05_final/rigged/burrow_rabbit/burrow_rabbit_anim.json",
+    "sheet": "05_final/anim_sprites/burrow_rabbit/burrow_rabbit_anim_sheet.png",
+    "gif": "05_final/anim_sprites/burrow_rabbit/burrow_rabbit_anim_preview.gif"
+   },
+   "bones": 10,
+   "boxes": 16
+  },
+  {
+   "id": "pond_duck",
+   "type": "rig",
+   "version": "v03",
+   "status": "GENERATED",
+   "clips": [
+    "idle",
+    "walk",
+    "run",
+    "eat",
+    "sleep",
+    "death"
+   ],
+   "files": {
+    "glb": "05_final/rigged/pond_duck/pond_duck_rigged.glb",
+    "anim_json": "05_final/rigged/pond_duck/pond_duck_anim.json",
+    "sheet": "05_final/anim_sprites/pond_duck/pond_duck_anim_sheet.png",
+    "gif": "05_final/anim_sprites/pond_duck/pond_duck_anim_preview.gif"
+   },
+   "bones": 9,
+   "boxes": 14
+  },
+  {
+   "id": "timber_bear",
+   "type": "rig",
+   "version": "v03",
+   "status": "GENERATED",
+   "clips": [
+    "idle",
+    "walk",
+    "run",
+    "eat",
+    "attack",
+    "sleep",
+    "death"
+   ],
+   "files": {
+    "glb": "05_final/rigged/timber_bear/timber_bear_rigged.glb",
+    "anim_json": "05_final/rigged/timber_bear/timber_bear_anim.json",
+    "sheet": "05_final/anim_sprites/timber_bear/timber_bear_anim_sheet.png",
+    "gif": "05_final/anim_sprites/timber_bear/timber_bear_anim_preview.gif"
+   },
+   "bones": 8,
+   "boxes": 21
+  },
+  {
+   "id": "dusk_wolf",
+   "type": "rig",
+   "version": "v03",
+   "status": "GENERATED",
+   "clips": [
+    "idle",
+    "walk",
+    "run",
+    "eat",
+    "attack",
+    "sleep",
+    "death"
+   ],
+   "files": {
+    "glb": "05_final/rigged/dusk_wolf/dusk_wolf_rigged.glb",
+    "anim_json": "05_final/rigged/dusk_wolf/dusk_wolf_anim.json",
+    "sheet": "05_final/anim_sprites/dusk_wolf/dusk_wolf_anim_sheet.png",
+    "gif": "05_final/anim_sprites/dusk_wolf/dusk_wolf_anim_preview.gif"
+   },
+   "bones": 9,
+   "boxes": 22
+  },
+  {
+   "id": "amber_bee",
+   "type": "rig",
+   "version": "v03",
+   "status": "GENERATED",
+   "clips": [
+    "idle",
+    "walk",
+    "run",
+    "eat",
+    "attack",
+    "fly",
+    "sleep",
+    "death"
+   ],
+   "files": {
+    "glb": "05_final/rigged/amber_bee/amber_bee_rigged.glb",
+    "anim_json": "05_final/rigged/amber_bee/amber_bee_anim.json",
+    "sheet": "05_final/anim_sprites/amber_bee/amber_bee_anim_sheet.png",
+    "gif": "05_final/anim_sprites/amber_bee/amber_bee_anim_preview.gif"
+   },
+   "bones": 6,
+   "boxes": 18
+  },
+  {
+   "id": "cave_bat",
+   "type": "rig",
+   "version": "v03",
+   "status": "GENERATED",
+   "clips": [
+    "idle",
+    "walk",
+    "run",
+    "eat",
+    "attack",
+    "fly",
+    "sleep",
+    "death"
+   ],
+   "files": {
+    "glb": "05_final/rigged/cave_bat/cave_bat_rigged.glb",
+    "anim_json": "05_final/rigged/cave_bat/cave_bat_anim.json",
+    "sheet": "05_final/anim_sprites/cave_bat/cave_bat_anim_sheet.png",
+    "gif": "05_final/anim_sprites/cave_bat/cave_bat_anim_preview.gif"
+   },
+   "bones": 7,
+   "boxes": 18
+  },
+  {
+   "id": "stone_turtle",
+   "type": "rig",
+   "version": "v03",
+   "status": "GENERATED",
+   "clips": [
+    "idle",
+    "walk",
+    "run",
+    "eat",
+    "sleep",
+    "death"
+   ],
+   "files": {
+    "glb": "05_final/rigged/stone_turtle/stone_turtle_rigged.glb",
+    "anim_json": "05_final/rigged/stone_turtle/stone_turtle_anim.json",
+    "sheet": "05_final/anim_sprites/stone_turtle/stone_turtle_anim_sheet.png",
+    "gif": "05_final/anim_sprites/stone_turtle/stone_turtle_anim_preview.gif"
+   },
+   "bones": 8,
+   "boxes": 21
+  },
+  {
+   "id": "hollow_walker",
+   "type": "rig",
+   "version": "v03",
+   "status": "GENERATED",
+   "clips": [
+    "idle",
+    "walk",
+    "run",
+    "eat",
+    "attack",
+    "sleep",
+    "death"
+   ],
+   "files": {
+    "glb": "05_final/rigged/hollow_walker/hollow_walker_rigged.glb",
+    "anim_json": "05_final/rigged/hollow_walker/hollow_walker_anim.json",
+    "sheet": "05_final/anim_sprites/hollow_walker/hollow_walker_anim_sheet.png",
+    "gif": "05_final/anim_sprites/hollow_walker/hollow_walker_anim_preview.gif"
+   },
+   "bones": 7,
+   "boxes": 21
+  },
+  {
+   "id": "thorn_crawler",
+   "type": "rig",
+   "version": "v03",
+   "status": "GENERATED",
+   "clips": [
+    "idle",
+    "walk",
+    "run",
+    "eat",
+    "attack",
+    "sleep",
+    "death"
+   ],
+   "files": {
+    "glb": "05_final/rigged/thorn_crawler/thorn_crawler_rigged.glb",
+    "anim_json": "05_final/rigged/thorn_crawler/thorn_crawler_anim.json",
+    "sheet": "05_final/anim_sprites/thorn_crawler/thorn_crawler_anim_sheet.png",
+    "gif": "05_final/anim_sprites/thorn_crawler/thorn_crawler_anim_preview.gif"
+   },
+   "bones": 10,
+   "boxes": 33
+  },
+  {
+   "id": "bone_ranger",
+   "type": "rig",
+   "version": "v03",
+   "status": "GENERATED",
+   "clips": [
+    "idle",
+    "walk",
+    "run",
+    "eat",
+    "attack",
+    "sleep",
+    "death"
+   ],
+   "files": {
+    "glb": "05_final/rigged/bone_ranger/bone_ranger_rigged.glb",
+    "anim_json": "05_final/rigged/bone_ranger/bone_ranger_anim.json",
+    "sheet": "05_final/anim_sprites/bone_ranger/bone_ranger_anim_sheet.png",
+    "gif": "05_final/anim_sprites/bone_ranger/bone_ranger_anim_preview.gif"
+   },
+   "bones": 8,
+   "boxes": 26
+  },
+  {
+   "id": "cave_stalker",
+   "type": "rig",
+   "version": "v03",
+   "status": "GENERATED",
+   "clips": [
+    "idle",
+    "walk",
+    "run",
+    "eat",
+    "attack",
+    "sleep",
+    "death"
+   ],
+   "files": {
+    "glb": "05_final/rigged/cave_stalker/cave_stalker_rigged.glb",
+    "anim_json": "05_final/rigged/cave_stalker/cave_stalker_anim.json",
+    "sheet": "05_final/anim_sprites/cave_stalker/cave_stalker_anim_sheet.png",
+    "gif": "05_final/anim_sprites/cave_stalker/cave_stalker_anim_preview.gif"
+   },
+   "bones": 7,
+   "boxes": 21
+  },
+  {
+   "id": "ember_slime",
+   "type": "rig",
+   "version": "v03",
+   "status": "GENERATED",
+   "clips": [
+    "idle",
+    "walk",
+    "run",
+    "eat",
+    "attack",
+    "sleep",
+    "death"
+   ],
+   "files": {
+    "glb": "05_final/rigged/ember_slime/ember_slime_rigged.glb",
+    "anim_json": "05_final/rigged/ember_slime/ember_slime_anim.json",
+    "sheet": "05_final/anim_sprites/ember_slime/ember_slime_anim_sheet.png",
+    "gif": "05_final/anim_sprites/ember_slime/ember_slime_anim_preview.gif"
+   },
+   "bones": 2,
+   "boxes": 5
+  },
+  {
+   "id": "night_howler",
+   "type": "rig",
+   "version": "v03",
+   "status": "GENERATED",
+   "clips": [
+    "idle",
+    "walk",
+    "run",
+    "eat",
+    "attack",
+    "sleep",
+    "death"
+   ],
+   "files": {
+    "glb": "05_final/rigged/night_howler/night_howler_rigged.glb",
+    "anim_json": "05_final/rigged/night_howler/night_howler_anim.json",
+    "sheet": "05_final/anim_sprites/night_howler/night_howler_anim_sheet.png",
+    "gif": "05_final/anim_sprites/night_howler/night_howler_anim_preview.gif"
+   },
+   "bones": 7,
+   "boxes": 19
+  },
+  {
+   "id": "player",
+   "type": "player_rig",
+   "version": "v03",
+   "status": "GENERATED",
+   "clips": [
+    "idle",
+    "walk",
+    "run",
+    "sneak_idle",
+    "sneak_walk",
+    "jump",
+    "fall",
+    "swim",
+    "climb",
+    "attack",
+    "mine",
+    "use",
+    "eat",
+    "drink",
+    "hurt",
+    "death",
+    "sleep"
+   ],
+   "files": {
+    "glb": "05_final/player/player_rigged.glb",
+    "anim_json": "05_final/player/player_anim.json",
+    "sheet": "05_final/anim_sprites/player/player_anim_sheet.png",
+    "gif": "05_final/anim_sprites/player/player_anim_preview.gif"
+   },
+   "bones": 13,
+   "boxes": 12
+  },
+  {
+   "id": "villager_man",
+   "type": "villager_rig",
+   "version": "v03",
+   "status": "GENERATED",
+   "clips": [
+    "idle",
+    "walk",
+    "run",
+    "eat",
+    "talk",
+    "nod",
+    "shake",
+    "work",
+    "hurt",
+    "death",
+    "sleep"
+   ],
+   "files": {
+    "glb": "05_final/villagers/villager_man_rigged.glb",
+    "anim_json": "05_final/villagers/villager_man_anim.json",
+    "sheet": "05_final/anim_sprites/villager_man/villager_man_anim_sheet.png",
+    "gif": "05_final/anim_sprites/villager_man/villager_man_anim_preview.gif"
+   },
+   "bones": 13,
+   "boxes": 13
+  },
+  {
+   "id": "villager_woman",
+   "type": "villager_rig",
+   "version": "v03",
+   "status": "GENERATED",
+   "clips": [
+    "idle",
+    "walk",
+    "run",
+    "eat",
+    "talk",
+    "nod",
+    "shake",
+    "work",
+    "hurt",
+    "death",
+    "sleep"
+   ],
+   "files": {
+    "glb": "05_final/villagers/villager_woman_rigged.glb",
+    "anim_json": "05_final/villagers/villager_woman_anim.json",
+    "sheet": "05_final/anim_sprites/villager_woman/villager_woman_anim_sheet.png",
+    "gif": "05_final/anim_sprites/villager_woman/villager_woman_anim_preview.gif"
+   },
+   "bones": 13,
+   "boxes": 15
+  }
+ ]
+}
