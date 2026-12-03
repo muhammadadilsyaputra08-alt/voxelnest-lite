@@ -67,13 +67,21 @@ jobs:
           ANDROID_NDK_HOME: ${{ env.ANDROID_NDK_HOME }}
           ANDROID_NDK_ROOT: ${{ env.ANDROID_NDK_ROOT }}
 
-      - name: Upload artifacts
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.7"
+
+      - name: Build APK (debug-signed)
+        working-directory: android
+        run: gradle --no-daemon assembleDebug
+
+      - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: voxelnest-android-libs
-          path: |
-            android/app/src/main/jniLibs/
-          if-no-files-found: warn
+          name: voxelnest-lite-apk
+          path: android/app/build/outputs/apk/debug/*.apk
+          if-no-files-found: error
           retention-days: 7
 
   smoke-desktop:
