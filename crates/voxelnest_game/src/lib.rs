@@ -62,7 +62,7 @@ pub fn load_content() -> Arc<Content> {
 
 pub fn build_app() -> App {
     let mut app = App::new();
-    app.add_plugins(DefaultPlugins.set(ImagePlugin::default_nearest()).set(WindowPlugin { primary_window: Some(Window { title: "VoxelNest Lite".into(), resolution: if std::env::var("VNL_AUTOTEST").is_ok() { (960., 540.).into() } else { (1280., 720.).into() }, ..default() }), ..default() }))
+    app.add_plugins(DefaultPlugins.set(ImagePlugin::default_nearest()).set(WindowPlugin { primary_window: Some(Window { title: "VoxelNest Lite".into(), resolution: if std::env::var("VNL_AUTOTEST").is_ok() { (960.0_f32, 540.0_f32).into() } else { (1280.0_f32, 720.0_f32).into() }, ..default() }), ..default() }))
         .add_plugins(MaterialPlugin::<VoxelMaterial> { prepass_enabled: false, shadows_enabled: false, ..default() })
         .init_state::<AppState>()
         .insert_resource(ContentRes(load_content())).init_resource::<Settings>().init_resource::<UiState>().init_resource::<Screen>().init_resource::<FxQueue>().init_resource::<world_render::Streaming>()
@@ -101,7 +101,7 @@ fn game_tick(time: Res<Time>, mut g: ResMut<GameRes>, inp: Res<input::InputRes>,
     let mut i = inp.0; if ui.screen != Screen::None { i = Input::default(); }
     g.0.update(time.delta_secs(), &i);
 }
-fn update_materials(g: Res<GameRes>, gfx: Res<Gfx>, mut mats: ResMut<Assets<VoxelMaterial>>, time: Res<Time>, settings: Res<Settings>, mut clear: ResMut<ClearColor>, content: Res<ContentRes>, mut flash: Local<f32>, mut fx: ResMut<FxQueue>) {
+fn update_materials(g: Res<GameRes>, gfx: Res<Gfx>, mut mats: ResMut<Assets<VoxelMaterial>>, time: Res<Time>, settings: Res<Settings>, mut clear: ResMut<ClearColor>, content: Res<ContentRes>, mut flash: Local<f32>, fx: ResMut<FxQueue>) {
     let day = g.0.daylight(); let night = Vec3::new(0.02, 0.03, 0.08); let dayc = Vec3::new(0.55, 0.76, 0.96); let dusk = (1.0 - (g.0.sun_height().abs() * 6.0).min(1.0)) * 0.5; let sky = night.lerp(dayc, day).lerp(Vec3::new(0.95, 0.55, 0.35), dusk * (1.0 - (day - 0.5).abs() * 1.4).clamp(0.0, 1.0) * 0.5);
     let held = g.0.player.inv.held().map_or(0.0, |s| { let j = &content.0.it(s.item).json; if j.id == "torch_item" { 0.8 } else if j.light > 0 { j.light as f32 / 14.0 } else { 0.0 } });
     *flash = (*flash - time.delta_secs() * 3.0).max(0.0); for e in fx.0.iter() { if let Ev::Flash(_) | Ev::Pulse(_) = e { *flash = 1.0; } }

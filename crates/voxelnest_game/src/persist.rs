@@ -1,7 +1,7 @@
 use std::path::PathBuf;
 use voxelnest_core::game::Game;
 pub fn save_dir() -> PathBuf {
-    #[cfg(target_os = "android")] { if let Some(app) = bevy::android::ANDROID_APP.get() { if let Some(p) = app.internal_data_path() { return p; } } PathBuf::from("/data/local/tmp") }
+    #[cfg(target_os = "android")] { if let Some(app) = bevy::window::ANDROID_APP.get() { if let Some(p) = app.internal_data_path() { return p; } } PathBuf::from("/data/local/tmp") }
     #[cfg(not(target_os = "android"))] { PathBuf::from("saves") }
 }
 pub fn save_path() -> PathBuf { save_dir().join("world.vnl") }
