@@ -48,6 +48,8 @@ fn despawn_all<T: Component>(mut commands: Commands, q: Query<Entity, With<T>>) 
 pub fn setup_camera_and_light(mut commands: Commands) {
     commands.spawn((Camera3d::default(), Camera { hdr: false, ..default() }, Projection::Perspective(PerspectiveProjection { fov: 1.2, near: 0.08, far: 600.0, ..default() }), Tonemapping::None, bevy::render::view::Msaa::Off, Transform::from_xyz(0., 80., 0.),
         DistanceFog { color: Color::srgb(0.6, 0.78, 0.95), falloff: FogFalloff::Linear { start: 40.0, end: 100.0 }, ..default() }, MainCam));
+    // Kamera UI terpisah: HUD digambar di pass sendiri, tidak berbagi target/tonemapping/fog dengan kamera dunia (anti-kedip di GPU Mali).
+    commands.spawn((Camera2d, Camera { order: 1, clear_color: ClearColorConfig::None, ..default() }, bevy::render::view::Msaa::Off, bevy::ui::IsDefaultUiCamera));
     commands.spawn((DirectionalLight { illuminance: 9000.0, shadows_enabled: false, ..default() }, Transform::from_xyz(0.3, 1.0, 0.2).looking_at(Vec3::ZERO, Vec3::Y), crate::entities::SunLight));
     commands.insert_resource(AmbientLight { color: Color::WHITE, brightness: 350.0, ..default() });
 }
