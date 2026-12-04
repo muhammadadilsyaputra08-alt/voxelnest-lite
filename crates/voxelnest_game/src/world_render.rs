@@ -57,10 +57,11 @@ pub fn start_meshing(mut g: ResMut<GameRes>, mut st: ResMut<Streaming>, content:
     }
     let _ = &mut g;
 }
-pub fn apply_meshes(mut commands: Commands, mut st: ResMut<Streaming>, mut meshes: ResMut<Assets<Mesh>>, gfx: Res<Gfx>) {
+pub fn apply_meshes(mut commands: Commands, mut st: ResMut<Streaming>, mut meshes: ResMut<Assets<Mesh>>, gfx: Res<Gfx>, mut grave: Local<Vec<(Entity, u8)>>) {
+    grave.retain_mut(|(e, n)| { if *n == 0 { commands.entity(*e).try_despawn(); false } else { *n -= 1; true } });
     let done: Vec<ChunkPos> = st.mesh_tasks.iter().filter(|(_, t)| t.is_finished()).map(|(p, _)| *p).take(3).collect();
     for p in done { let Some(t) = st.mesh_tasks.remove(&p) else { continue }; let Some(cm) = block_on(future::poll_once(t)) else { continue };
-        let olds = st.ents.remove(&p).unwrap_or([None, None]); for e in olds.into_iter().flatten() { commands.entity(e).despawn(); }
+        let olds = st.ents.remove(&p).unwrap_or([None, None]); for e in olds.into_iter().flatten() { grave.push((e, 3)); }
         let tf = Transform::from_xyz(p.0 as f32 * 16.0, 0.0, p.1 as f32 * 16.0); let mut ents = [None, None];
         if !cm.opaque.is_empty() { ents[0] = Some(commands.spawn((Mesh3d(meshes.add(buf_to_mesh(&cm.opaque))), MeshMaterial3d(gfx.mat_opaque.clone()), tf, ChunkEntity(p))).id()); }
         if !cm.blend.is_empty() { ents[1] = Some(commands.spawn((Mesh3d(meshes.add(buf_to_mesh(&cm.blend))), MeshMaterial3d(gfx.mat_blend.clone()), tf, ChunkEntity(p))).id()); }

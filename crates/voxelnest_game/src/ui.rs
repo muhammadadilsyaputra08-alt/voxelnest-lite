@@ -46,12 +46,20 @@ impl Plugin for UiPlugin { fn build(&self, app: &mut App) {
 fn despawn_all<T: Component>(mut commands: Commands, q: Query<Entity, With<T>>) { for e in &q { commands.entity(e).despawn(); } }
 
 pub fn setup_camera_and_light(mut commands: Commands) {
-    commands.spawn((Camera3d::default(), Camera { hdr: false, ..default() }, Projection::Perspective(PerspectiveProjection { fov: 1.2, near: 0.08, far: 600.0, ..default() }), Tonemapping::None, Transform::from_xyz(0., 80., 0.),
+    commands.spawn((Camera3d::default(), Camera { hdr: false, ..default() }, Projection::Perspective(PerspectiveProjection { fov: 1.2, near: 0.08, far: 600.0, ..default() }), Tonemapping::None, bevy::render::view::Msaa::Off, Transform::from_xyz(0., 80., 0.),
         DistanceFog { color: Color::srgb(0.6, 0.78, 0.95), falloff: FogFalloff::Linear { start: 40.0, end: 100.0 }, ..default() }, MainCam));
     commands.spawn((DirectionalLight { illuminance: 9000.0, shadows_enabled: false, ..default() }, Transform::from_xyz(0.3, 1.0, 0.2).looking_at(Vec3::ZERO, Vec3::Y), crate::entities::SunLight));
     commands.insert_resource(AmbientLight { color: Color::WHITE, brightness: 350.0, ..default() });
 }
 
+fn set_vis(v: &mut Mut<Visibility>, n: Visibility) { if **v != n { **v = n; } }
+fn set_img(im: &mut Mut<ImageNode>, h: Handle<Image>) { if im.image != h { im.image = h; } }
+fn set_icon(im: &mut Mut<ImageNode>, n: ImageNode) {
+    let same = im.image == n.image && match (&im.texture_atlas, &n.texture_atlas) { (Some(a), Some(b)) => a.index == b.index && a.layout == b.layout, (None, None) => true, _ => false };
+    if !same { **im = n; }
+}
+fn set_text(t: &mut Mut<Text>, n: String) { if t.0 != n { t.0 = n; } }
+fn set_col(im: &mut Mut<ImageNode>, c: Color) { if im.color != c { im.color = c; } }
 fn txt(s: impl Into<String>, size: f32, col: Color) -> impl Bundle { (Text::new(s), TextFont { font_size: size, ..default() }, TextColor(col)) }
 fn panel_img(g: &Gfx, name: &str, border: f32) -> ImageNode {
     ImageNode { image: g.ui(name), image_mode: NodeImageMode::Sliced(TextureSlicer { border: BorderRect::all(border), center_scale_mode: SliceScaleMode::Stretch, sides_scale_mode: SliceScaleMode::Stretch, max_corner_scale: 1.0 }), ..default() }
@@ -132,14 +140,14 @@ fn hud_status(g: Res<GameRes>, gfx: Res<Gfx>, content: Res<ContentRes>,
     mut icons: Query<(&HotbarIcon, &mut ImageNode, &mut Visibility), (Without<HotbarBg>, Without<ArmorIdx>, Without<HeartIdx>, Without<HungerIdx>, Without<HandItem>, Without<BubbleIdx>)>,
     mut counts: Query<(&HotbarCount, &mut Text), (Without<ToastText>, Without<NameText>, Without<InfoText>)>, mut durs: Query<(&HotbarDur, &mut Node, &mut Visibility), (Without<HotbarIcon>, Without<BubbleIdx>, Without<ArmorIdx>, Without<MineBar>)>) {
     let c = &content.0; let p = &g.0.player;
-    for (h, mut im) in &mut hearts { let v = p.health - h.0 as f32 * 2.0; im.image = gfx.ui(if v >= 2.0 { "heart_full" } else if v >= 1.0 { "heart_half" } else { "heart_empty" }); }
-    for (h, mut im) in &mut hungers { let v = p.hunger - h.0 as f32 * 2.0; im.image = gfx.ui(if v >= 2.0 { "hunger_full" } else if v >= 1.0 { "hunger_half" } else { "hunger_empty" }); }
-    let def = p.inv.defense(c) as f32; for (a, mut im, mut vis) in &mut armors { let v = def - a.0 as f32 * 2.0; *vis = if def > 0.0 { Visibility::Inherited } else { Visibility::Hidden }; im.image = gfx.ui(if v >= 2.0 { "armor_full" } else if v >= 1.0 { "armor_half" } else { "armor_empty" }); }
-    for (b, mut vis) in &mut bubbles { *vis = if p.air < 10.0 && (b.0 as f32) < p.air { Visibility::Inherited } else { Visibility::Hidden }; }
-    for (b, mut im) in &mut bg { im.image = gfx.ui(if b.0 == p.inv.selected { "slot_sel" } else { "slot" }); }
-    for (ic, mut im, mut vis) in &mut icons { match p.inv.slots[ic.0] { Some(s) => { *im = gfx.icon(c.it(s.item).icon); *vis = Visibility::Inherited; } None => *vis = Visibility::Hidden } }
-    for (cn, mut t) in &mut counts { t.0 = match p.inv.slots[cn.0] { Some(s) if s.count > 1 => s.count.to_string(), _ => String::new() }; }
-    for (d, mut n, mut vis) in &mut durs { match p.inv.slots[d.0] { Some(s) if c.it(s.item).json.durability > 0 && c.it(s.item).json.stack == 1 && s.dur < c.it(s.item).json.durability => { let f = s.dur as f32 / c.it(s.item).json.durability as f32; n.width = Val::Px(46. * gfx.k * 0.76 * f); *vis = Visibility::Inherited; } _ => *vis = Visibility::Hidden } }
+    for (h, mut im) in &mut hearts { let v = p.health - h.0 as f32 * 2.0; set_img(&mut im, gfx.ui(if v >= 2.0 { "heart_full" } else if v >= 1.0 { "heart_half" } else { "heart_empty" })); }
+    for (h, mut im) in &mut hungers { let v = p.hunger - h.0 as f32 * 2.0; set_img(&mut im, gfx.ui(if v >= 2.0 { "hunger_full" } else if v >= 1.0 { "hunger_half" } else { "hunger_empty" })); }
+    let def = p.inv.defense(c) as f32; for (a, mut im, mut vis) in &mut armors { let v = def - a.0 as f32 * 2.0; set_vis(&mut vis, if def > 0.0 { Visibility::Inherited } else { Visibility::Hidden }); set_img(&mut im, gfx.ui(if v >= 2.0 { "armor_full" } else if v >= 1.0 { "armor_half" } else { "armor_empty" })); }
+    for (b, mut vis) in &mut bubbles { set_vis(&mut vis, if p.air < 10.0 && (b.0 as f32) < p.air { Visibility::Inherited } else { Visibility::Hidden }); }
+    for (b, mut im) in &mut bg { set_img(&mut im, gfx.ui(if b.0 == p.inv.selected { "slot_sel" } else { "slot" })); }
+    for (ic, mut im, mut vis) in &mut icons { match p.inv.slots[ic.0] { Some(s) => { set_icon(&mut im, gfx.icon(c.it(s.item).icon)); set_vis(&mut vis, Visibility::Inherited); } None => set_vis(&mut vis, Visibility::Hidden) } }
+    for (cn, mut t) in &mut counts { let n = match p.inv.slots[cn.0] { Some(s) if s.count > 1 => s.count.to_string(), _ => String::new() }; set_text(&mut t, n); }
+    for (d, mut n, mut vis) in &mut durs { match p.inv.slots[d.0] { Some(s) if c.it(s.item).json.durability > 0 && c.it(s.item).json.stack == 1 && s.dur < c.it(s.item).json.durability => { let f = s.dur as f32 / c.it(s.item).json.durability as f32; let wv = Val::Px(46. * gfx.k * 0.76 * f); if n.width != wv { n.width = wv; } set_vis(&mut vis, Visibility::Inherited); } _ => set_vis(&mut vis, Visibility::Hidden) } }
 }
 #[allow(clippy::type_complexity)]
 fn hud_texts(g: Res<GameRes>, gfx: Res<Gfx>, mut ui: ResMut<UiState>, time: Res<Time>, content: Res<ContentRes>,
@@ -148,25 +156,25 @@ fn hud_texts(g: Res<GameRes>, gfx: Res<Gfx>, mut ui: ResMut<UiState>, time: Res<
     mut hand: Query<(&mut ImageNode, &mut Visibility, &mut Transform), (With<HandItem>, Without<MineBar>)>,
     mut bar: Query<&mut Visibility, (With<MineBar>, Without<HandItem>)>, mut fill: Query<&mut Node, With<MineBarFill>>) {
     let c = &content.0; let p = &g.0.player; let max = c.config.max_health;
-    if let Some((s, t)) = ui.toast.as_mut() { *t -= time.delta_secs(); let a = (*t).clamp(0., 1.); for (mut tx, mut col) in &mut toast { tx.0 = s.clone(); col.0 = Color::srgba(1., 1., 1., a); } if *t <= 0.0 { ui.toast = None; } } else { for (mut tx, _) in &mut toast { tx.0.clear(); } }
+    if let Some((s, t)) = ui.toast.as_mut() { *t -= time.delta_secs(); let a = (*t).clamp(0., 1.); for (mut tx, mut col) in &mut toast { if tx.0 != *s { tx.0 = s.clone(); } let nc = Color::srgba(1., 1., 1., a); if col.0 != nc { col.0 = nc; } } if *t <= 0.0 { ui.toast = None; } } else { for (mut tx, _) in &mut toast { if !tx.0.is_empty() { tx.0.clear(); } } }
     if ui.last_sel != p.inv.selected { ui.last_sel = p.inv.selected; ui.name_t = 2.0; } ui.name_t = (ui.name_t - time.delta_secs()).max(0.0);
-    for mut t in &mut name { t.0 = if ui.name_t > 0.0 { p.inv.held().map(|s| c.it(s.item).json.name.clone()).unwrap_or_default() } else { String::new() }; }
+    for mut t in &mut name { let n = if ui.name_t > 0.0 { p.inv.held().map(|s| c.it(s.item).json.name.clone()).unwrap_or_default() } else { String::new() }; set_text(&mut t, n); }
     for mut t in &mut info { let mut s = format!("{}  Hari {}", g.0.clock_string(), g.0.day + 1); if g.0.mode == Mode::Creative { s += "  [Creative]"; }
         let has = |n: &str| p.inv.slots.iter().flatten().any(|st| c.it(st.item).json.id == n);
         if has("compass") { let t = p.compass_target.unwrap_or(p.spawn); let d = t - p.pos; let ang = (d.x.atan2(-d.z).to_degrees() + p.yaw.to_degrees()).rem_euclid(360.0); let arrows = ["^", "^>", ">", "v>", "v", "<v", "<", "<^"]; s += &format!("\nKompas {} {}m", arrows[((ang + 22.5) / 45.0) as usize % 8], Vec2::new(d.x, d.z).length() as i32); }
         if has("pocket_clock") || g.0.mode == Mode::Creative { s += &format!("\nXYZ {:.0} {:.0} {:.0}", p.pos.x, p.pos.y, p.pos.z); }
-        t.0 = s; }
-    let a = (p.hurt_t / 0.45).clamp(0., 1.) * 0.9 + if p.health <= 6.0 && max > 0.0 { 0.25 } else { 0.0 }; for mut im in &mut vig { im.color = Color::srgba(1., 1., 1., a.min(1.0)); }
-    for (mut im, mut vis, mut tf) in &mut hand { match p.inv.held() { Some(s) => { *im = gfx.icon(c.it(s.item).icon); *vis = Visibility::Inherited; let sw = (p.swing / 0.35).clamp(0., 1.); let eat = if p.eating.is_some() { (p.eat_t * 12.0).sin() * 0.12 } else { 0.0 }; tf.rotation = Quat::from_rotation_z(-sw * 1.0 + eat); } None => *vis = Visibility::Hidden } }
-    let mining = p.mine_pos.is_some(); for mut v in &mut bar { *v = if mining { Visibility::Inherited } else { Visibility::Hidden }; }
-    if let Some(mp) = p.mine_pos { let id = g.0.world.get(mp.x, mp.y, mp.z); let bt = g.0.break_time(id).max(0.01); for mut n in &mut fill { n.width = Val::Percent((p.mine_prog / bt * 100.0).clamp(0., 100.)); } }
+        set_text(&mut t, s); }
+    let a = (p.hurt_t / 0.45).clamp(0., 1.) * 0.9 + if p.health <= 6.0 && max > 0.0 { 0.25 } else { 0.0 }; for mut im in &mut vig { set_col(&mut im, Color::srgba(1., 1., 1., a.min(1.0))); }
+    for (mut im, mut vis, mut tf) in &mut hand { match p.inv.held() { Some(s) => { set_icon(&mut im, gfx.icon(c.it(s.item).icon)); set_vis(&mut vis, Visibility::Inherited); let sw = (p.swing / 0.35).clamp(0., 1.); let eat = if p.eating.is_some() { (p.eat_t * 12.0).sin() * 0.12 } else { 0.0 }; let rot = Quat::from_rotation_z(-sw * 1.0 + eat); if tf.rotation != rot { tf.rotation = rot; } } None => set_vis(&mut vis, Visibility::Hidden) } }
+    let mining = p.mine_pos.is_some(); for mut v in &mut bar { set_vis(&mut v, if mining { Visibility::Inherited } else { Visibility::Hidden }); }
+    if let Some(mp) = p.mine_pos { let id = g.0.world.get(mp.x, mp.y, mp.z); let bt = g.0.break_time(id).max(0.01); for mut n in &mut fill { let wv = Val::Percent((p.mine_prog / bt * 100.0).clamp(0., 100.)); if n.width != wv { n.width = wv; } } }
 }
 fn touch_visuals(ts: Res<TouchState>, gfx: Res<Gfx>, windows: Query<&Window>, mut base: Query<(&mut Node, &mut ImageNode), (With<JoyBase>, Without<JoyKnob>)>, mut knob: Query<&mut Node, (With<JoyKnob>, Without<JoyBase>)>, mut btns: Query<(&BtnNode, &mut ImageNode), (Without<JoyBase>, Without<JoyKnob>)>, input: Res<InputRes>) {
     let Ok(win) = windows.single() else { return }; let h = win.height(); let k = gfx.k; let def = Vec2::new(70. * k + 64. * k, h - 190. * k + 64. * k);
     let o = ts.joy_origin.unwrap_or(def); let v = if ts.joy_origin.is_some() { (ts.joy_pos - o).clamp_length_max(64. * k) } else { Vec2::ZERO };
-    for (mut n, mut im) in &mut base { n.left = Val::Px(o.x - 64. * k); n.top = Val::Px(o.y - 64. * k); im.color = Color::srgba(1., 1., 1., if ts.joy_origin.is_some() { 0.6 } else { 0.28 }); }
-    for mut n in &mut knob { n.left = Val::Px(o.x + v.x - 32. * k); n.top = Val::Px(o.y + v.y - 32. * k); }
-    for (b, mut im) in &mut btns { let on = match b.0 { Btn::Sneak => ts.sneak, Btn::Sprint => ts.sprint, other => *ts.held.get(&other).unwrap_or(&false) }; let base_a = if matches!(b.0, Btn::Mine | Btn::Use | Btn::Jump) { 0.78 } else { 0.62 }; im.color = if on { Color::srgba(1., 0.9, 0.5, 0.95) } else { Color::srgba(1., 1., 1., base_a) }; }
+    for (mut n, mut im) in &mut base { let (l, t) = (Val::Px(o.x - 64. * k), Val::Px(o.y - 64. * k)); if n.left != l { n.left = l; } if n.top != t { n.top = t; } set_col(&mut im, Color::srgba(1., 1., 1., if ts.joy_origin.is_some() { 0.6 } else { 0.28 })); }
+    for mut n in &mut knob { let (l, t) = (Val::Px(o.x + v.x - 32. * k), Val::Px(o.y + v.y - 32. * k)); if n.left != l { n.left = l; } if n.top != t { n.top = t; } }
+    for (b, mut im) in &mut btns { let on = match b.0 { Btn::Sneak => ts.sneak, Btn::Sprint => ts.sprint, other => *ts.held.get(&other).unwrap_or(&false) }; let base_a = if matches!(b.0, Btn::Mine | Btn::Use | Btn::Jump) { 0.78 } else { 0.62 }; set_col(&mut im, if on { Color::srgba(1., 0.9, 0.5, 0.95) } else { Color::srgba(1., 1., 1., base_a) }); }
     let _ = input;
 }
 fn death_check(g: Res<GameRes>, mut ui: ResMut<UiState>) { if g.0.player.dead && ui.screen != Screen::Dead { ui.screen = Screen::Dead; ui.dirty = true; } }

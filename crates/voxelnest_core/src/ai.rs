@@ -39,7 +39,9 @@ impl Game {
         let c = self.c.clone(); let d = &c.mobs[m.kind].json; let (w, h) = ((d.hitbox[0] + d.hitbox[2]) * 0.5, d.hitbox[1]); let w = w.clamp(0.3, 0.8);
         let flying = d.can_fly && m.st != St::Hang; let dead = m.st == St::Dead;
         let mut want = Vec3::ZERO;
-        if let (Some(g), false) = (goal, dead) { let dir = if flying { g - m.pos } else { hv(g - m.pos) }; let l = dir.length(); if l > 0.15 { want = dir / l * speed; m.yaw = turn(m.yaw, dir.x.atan2(dir.z), 7.0 * dt); } }
+        if let (Some(g), false) = (goal, dead) { let dir = if flying { g - m.pos } else { hv(g - m.pos) }; let l = dir.length(); if l > 0.15 { want = dir / l * speed; } }
+        if !flying && !dead && m.ai != Ai::Bouncer { want = self.steer(m, want, w, h, dt); }
+        if want.length() > 0.01 { m.yaw = turn(m.yaw, want.x.atan2(want.z), 7.0 * dt); }
         let k = (if m.on_ground || flying { 10.0 } else { 2.0 } * dt).min(1.0); m.vel.x += (want.x - m.vel.x) * k; m.vel.z += (want.z - m.vel.z) * k;
         let wet = in_fluid(&self.world, &c, m.pos + Vec3::Y * h * 0.4);
         if flying { m.vel.y += (want.y - m.vel.y) * k; if m.st == St::Idle || m.st == St::Fly && goal.is_none() { m.vel.y += (m.phase + self.elapsed).sin() * 0.3 * dt; } }
@@ -54,6 +56,41 @@ impl Game {
         let sp = hv(m.vel).length();
         if m.st != St::Dead { m.clip = match m.st { St::Attack => Clip::Attack, St::Eat => Clip::Eat, St::Sleep | St::Hide => Clip::Sleep, St::Hang => Clip::Sleep, _ => if flying { Clip::Fly } else if sp > d.walk_speed * 1.4 + 0.2 { Clip::Run } else if sp > 0.25 { Clip::Walk } else { Clip::Idle } }; }
         if m.pos.y < -10.0 { m.hp = 0.0; m.st = St::Dead; }
+    }
+
+
+    /// Apakah mob bisa melangkah ke arah `dir`? (kaki+kepala kosong, atau bisa naik 1 blok, tidak ada jurang dalam)
+    fn passable(&self, c: &Content, pos: Vec3, dir: Vec3, w: f32, h: f32) -> bool {
+        let f = hv(dir).normalize_or_zero(); if f == Vec3::ZERO { return true; }
+        let hh = (h.ceil() as i32).max(1); let y = pos.y.floor() as i32;
+        for dist in [w * 0.5 + 0.3, w * 0.5 + 0.8] {
+            let a = pos + f * dist; let (x, z) = (a.x.floor() as i32, a.z.floor() as i32);
+            let solid = |yy: i32| { let d = c.b(self.world.get(x, yy, z)); d.json.solid && d.render != Render::Cross && d.render != Render::Ladder };
+            let mut free = true; for k in 0..hh { if solid(y + k) { free = false; break; } }
+            if free { let mut drop = 0; while drop < 4 && !solid(y - 1 - drop) { drop += 1; } if drop >= 4 { return false; } continue; }
+            let mut step = true; for k in 1..=hh { if solid(y + k) { step = false; break; } }
+            if !step { return false; }
+        }
+        true
+    }
+    /// Steering lokal: hindari rintangan & jurang, deteksi macet, cari arah bersih, reset tujuan bila buntu.
+    fn steer(&mut self, m: &mut Mob, want: Vec3, w: f32, h: f32, dt: f32) -> Vec3 {
+        let spd = want.length();
+        if spd < 0.01 { m.stuck_n = 0; m.detour_t = 0.0; m.chk_t = 0.0; m.chk_pos = m.pos; return want; }
+        let c = self.c.clone();
+        m.chk_t += dt;
+        if m.chk_t >= 0.5 { let moved = hv(m.pos - m.chk_pos).length(); let exp = spd * 0.5; if m.on_ground && moved < exp * 0.2 { m.stuck_n = m.stuck_n.saturating_add(1); } else if moved > exp * 0.5 { m.stuck_n = 0; } m.chk_t = 0.0; m.chk_pos = m.pos; }
+        if m.detour_t > 0.0 { m.detour_t -= dt; if m.detour_t > 0.0 { return m.detour_dir * spd; } }
+        let dir = hv(want).normalize_or_zero(); if dir == Vec3::ZERO { return want; }
+        if self.passable(&c, m.pos, dir, w, h) && m.stuck_n == 0 { return want; }
+        let side = if (m.id + m.stuck_n as u32) % 2 == 0 { 1.0f32 } else { -1.0 };
+        for ang in [0.8f32, 1.57, 2.3, 3.14] { for sg in [side, -side] {
+            let a = ang * sg; let (sn, cs) = a.sin_cos(); let d = Vec3::new(dir.x * cs - dir.z * sn, 0.0, dir.x * sn + dir.z * cs);
+            if self.passable(&c, m.pos, d, w, h) { m.detour_dir = d; m.detour_t = 0.7 + 0.25 * (m.stuck_n.min(4) as f32); return d * spd; } } }
+        // buntu total: lupakan tujuan lama agar otak memilih tujuan baru
+        m.target = None; m.path.clear(); m.timer = 0.0; m.stuck_n = 1;
+        if matches!(m.st, St::Wander | St::Chase | St::Flee | St::Retreat) && m.ai != Ai::Territorial { m.st = St::Idle; }
+        Vec3::ZERO
     }
 
     // arah menjauh dari titik ancaman
