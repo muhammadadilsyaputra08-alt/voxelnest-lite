@@ -81,6 +81,13 @@ jobs:
       - name: Build APK
         working-directory: crates/voxelnest_game
         run: cargo apk build --release --lib
+      - name: Verifikasi libc++_shared tertaut
+        run: |
+          set -e
+          unzip -p target/release/apk/VoxelNestLite.apk lib/arm64-v8a/libvoxelnest_game.so > /tmp/vn.so
+          unzip -l target/release/apk/VoxelNestLite.apk | grep "libc++_shared.so"
+          "$ANDROID_NDK_ROOT/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-readelf" -d /tmp/vn.so | grep NEEDED
+          "$ANDROID_NDK_ROOT/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-readelf" -d /tmp/vn.so | grep -q "libc++_shared.so"
       - name: Unggah APK
         uses: actions/upload-artifact@v4
         with:
