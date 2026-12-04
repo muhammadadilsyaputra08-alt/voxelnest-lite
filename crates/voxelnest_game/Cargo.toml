@@ -26,6 +26,7 @@ package = "com.voxelnest.lite"
 apk_name = "VoxelNestLite"
 assets = "../../assets"
 resources = "../../android/res"
+runtime_libs = "runtime_libs"
 build_targets = ["aarch64-linux-android"]
 
 [package.metadata.android.sdk]
