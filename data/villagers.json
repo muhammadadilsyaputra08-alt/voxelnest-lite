@@ -1,0 +1,22 @@
+[
+ {
+  "id": "farmer_m",
+  "model": "models/villagers/villager_man_farmer_m_rigged.glb",
+  "name": "Farmer"
+ },
+ {
+  "id": "smith_m",
+  "model": "models/villagers/villager_man_smith_m_rigged.glb",
+  "name": "Smith"
+ },
+ {
+  "id": "weaver_f",
+  "model": "models/villagers/villager_woman_weaver_f_rigged.glb",
+  "name": "Weaver"
+ },
+ {
+  "id": "healer_f",
+  "model": "models/villagers/villager_woman_healer_f_rigged.glb",
+  "name": "Healer"
+ }
+]

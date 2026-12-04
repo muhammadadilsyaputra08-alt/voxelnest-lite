@@ -1,0 +1,108 @@
+[
+ {
+  "id": "plains",
+  "name": "Plains",
+  "surface": "grass_block",
+  "sub": "dirt",
+  "base": 30,
+  "amp": 5,
+  "tree": "oak",
+  "tree_density": 0.004,
+  "flora": [
+   "tall_grass",
+   "wild_flower"
+  ],
+  "flora_density": 0.14,
+  "mobs": [
+   "meadow_deer",
+   "cluckbird",
+   "burrow_rabbit",
+   "woolly_sheep",
+   "amber_bee"
+  ],
+  "fog": [
+   0.62,
+   0.78,
+   0.95
+  ]
+ },
+ {
+  "id": "forest",
+  "name": "Forest",
+  "surface": "grass_block",
+  "sub": "dirt",
+  "base": 31,
+  "amp": 6,
+  "tree": "oak",
+  "tree_density": 0.045,
+  "flora": [
+   "tall_grass",
+   "roots",
+   "red_mushroom",
+   "blue_mushroom",
+   "wild_flower",
+   "berry_crop",
+   "berry_crop"
+  ],
+  "flora_density": 0.1,
+  "mobs": [
+   "timber_bear",
+   "dusk_wolf",
+   "meadow_deer",
+   "amber_bee",
+   "burrow_rabbit"
+  ],
+  "fog": [
+   0.52,
+   0.7,
+   0.62
+  ]
+ },
+ {
+  "id": "desert",
+  "name": "Desert",
+  "surface": "sand",
+  "sub": "sand",
+  "base": 29,
+  "amp": 4,
+  "tree": null,
+  "tree_density": 0,
+  "flora": [
+   "dry_bush"
+  ],
+  "flora_density": 0.012,
+  "mobs": [
+   "burrow_rabbit"
+  ],
+  "fog": [
+   0.9,
+   0.82,
+   0.62
+  ]
+ },
+ {
+  "id": "mountain",
+  "name": "Mountain",
+  "surface": "stone",
+  "sub": "stone",
+  "base": 44,
+  "amp": 30,
+  "tree": "pine",
+  "tree_density": 0.012,
+  "flora": [
+   "dry_bush"
+  ],
+  "flora_density": 0.01,
+  "mobs": [
+   "woolly_sheep",
+   "stone_turtle",
+   "timber_bear",
+   "dusk_wolf"
+  ],
+  "fog": [
+   0.72,
+   0.82,
+   0.92
+  ]
+ }
+]

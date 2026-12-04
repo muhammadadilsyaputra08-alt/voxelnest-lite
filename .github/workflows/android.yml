@@ -1,0 +1,82 @@
+name: Android Build
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+  workflow_dispatch:
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  test:
+    name: Validasi data + tes inti
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          shared-key: core
+      - name: Validasi aset & data
+        run: |
+          python3 -m pip install pillow numpy
+          python3 tools/validate_project.py
+      - name: Tes crate inti (dunia, AI, crafting, simpan/muat)
+        run: cargo test -p voxelnest_core --release
+
+  apk:
+    name: Build APK (arm64-v8a)
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-linux-android
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: Swatinem/rust-cache@v2
+        with:
+          shared-key: android
+          workspaces: ". -> target"
+      - name: Siapkan Android SDK/NDK
+        run: |
+          set -e
+          export ANDROID_HOME="${ANDROID_HOME:-$ANDROID_SDK_ROOT}"
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses >/dev/null || true
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-34" "build-tools;34.0.0" >/dev/null
+          echo "ANDROID_HOME=$ANDROID_HOME" >> "$GITHUB_ENV"
+          echo "ANDROID_SDK_ROOT=$ANDROID_HOME" >> "$GITHUB_ENV"
+          echo "ANDROID_NDK_ROOT=$ANDROID_NDK_LATEST_HOME" >> "$GITHUB_ENV"
+          echo "ANDROID_NDK_HOME=$ANDROID_NDK_LATEST_HOME" >> "$GITHUB_ENV"
+      - name: Pasang cargo-apk
+        run: cargo install cargo-apk --version 0.10.0 --locked
+      - name: Keystore rilis
+        env:
+          KS_B64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          KS_PASS: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+        run: |
+          set -e
+          if [ -n "$KS_B64" ]; then
+            echo "$KS_B64" | base64 -d > "$RUNNER_TEMP/release.keystore"; PASS="$KS_PASS"
+          else
+            PASS=android
+            keytool -genkeypair -v -keystore "$RUNNER_TEMP/release.keystore" -alias voxelnest -keyalg RSA -keysize 2048 -validity 10000 \
+              -storepass "$PASS" -keypass "$PASS" -dname "CN=VoxelNest Lite, O=Dev, C=ID"
+          fi
+          echo "CARGO_APK_RELEASE_KEYSTORE=$RUNNER_TEMP/release.keystore" >> "$GITHUB_ENV"
+          echo "CARGO_APK_RELEASE_KEYSTORE_PASSWORD=$PASS" >> "$GITHUB_ENV"
+      - name: Build APK
+        working-directory: crates/voxelnest_game
+        run: cargo apk build --release --lib
+      - name: Unggah APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: VoxelNestLite-arm64-apk
+          path: target/release/apk/*.apk
+          if-no-files-found: error

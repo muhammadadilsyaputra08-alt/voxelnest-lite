@@ -1,0 +1,7 @@
+{
+ "day_length_s": 1200.0, "start_time": 0.08, "view_distance": 4, "world_height": 96, "sea_level": 28,
+ "gravity": 28.0, "jump_speed": 8.6, "walk_speed": 4.0, "sprint_speed": 6.0, "sneak_speed": 1.6, "swim_speed": 2.4, "fly_speed": 9.0,
+ "reach": 5.0, "auto_jump": true, "max_health": 20, "max_hunger": 20, "respawn_invulnerable_s": 3.0,
+ "spawn_interval_s": 4.0, "mob_caps": {"passive": 22, "neutral": 10, "hostile": 14, "ambient": 8},
+ "despawn_distance": 80, "random_ticks_per_chunk": 3, "autosave_s": 60
+}

@@ -1,57 +1,31 @@
-# VoxelNest Lite v0.5.0
+# VoxelNest Lite (Rust · Bevy 0.16 · Android)
 
-3D Voxel Sandbox / Survival / Creative — Android landscape, offline.
+Game voxel sandbox 3D offline untuk Android berdasarkan PRD *Game Concept & Content Catalog v0.2.0 (Asset Aligned)* dan asset pack v03.
 
-PRD: Game Concept & Content Catalog v0.2.0 Asset-Aligned + asset pack v03.
+| Lapisan | Isi |
+|---|---|
+| `crates/voxelnest_core` | Logika game murni Rust (tanpa engine): dunia prosedural, cahaya, meshing, fisika, crafting, furnace, pertanian, AI mob adaptif, spawn, simpan/muat. **Diuji headless.** |
+| `crates/voxelnest_game` | Front-end Bevy: shader terrain, streaming chunk, kontrol sentuh, HUD/menu/inventaris, entitas GLB beranimasi, audio. Target `cdylib` (Android) + `bin` (desktop). |
+| `data/*.json` | Seluruh konten (block, item, mob, resep, biome, villager, atlas, konfigurasi) — data-driven. |
+| `assets/` | Aset v03 **tanpa diubah** (hash di `data/asset_manifest.json`) + aset tambahan hasil pipeline gaya yang sama. |
+| `tools/*.py` | Python: `prepare_assets`, `build_content`, `gen_extra_tiles`, `gen_ui_assets`, `gen_audio`, `validate_project`. |
+| `.github/workflows/android.yml` | CI: validasi → tes inti → build APK (cargo-apk) → artifact. |
 
-## Features
+## Build
+**Tes (cepat, tanpa GPU):** `python3 tools/validate_project.py && cargo test -p voxelnest_core --release`
 
-- Procedural voxel world (7×7 chunks) with **atlas-textured** blocks
-- Dig / place + dirty remesh
-- Player + 5 Alpha **GLB models**
-- Touch: virtual joystick + DIG / PLACE / JUMP / INV buttons
-- Inventory panel (E), crafting (R), save (F5) / load (F9)
-- Survival vitals, day/night, basic Adaptive AI
-- Android Gradle skeleton + GitHub Actions NDK workflow
+**Desktop (uji):** `BEVY_ASSET_ROOT=$PWD cargo run -p voxelnest_game --release`
+Kontrol desktop: WASD, mouse, Spasi lompat, Shift jongkok, Ctrl lari, klik kiri tambang/serang, klik kanan pakai/pasang, 1-9/scroll hotbar, E inventaris, F terbang (Creative), F5 kamera, Esc jeda.
 
-## Run (desktop)
+**Android lokal:** pasang Android SDK + NDK, `rustup target add aarch64-linux-android`, `cargo install cargo-apk --version 0.10.0 --locked`, lalu
+`cd crates/voxelnest_game && cargo apk build --release --lib` → `target/release/apk/VoxelNestLite.apk`.
 
-```bash
-# Rust ≥ 1.79, Bevy 0.14
-cargo run --features desktop
-```
+**GitHub:** push ke `main`; job `apk` menghasilkan artifact `VoxelNestLite-arm64-apk`. Opsional isi secrets `ANDROID_KEYSTORE_BASE64` dan `ANDROID_KEYSTORE_PASSWORD` untuk tanda tangan sendiri (jika kosong, keystore dibuat otomatis di CI).
 
-| Key | Action |
-|-----|--------|
-| WASD | Move |
-| Mouse | Look |
-| LMB / X | Dig |
-| RMB / C | Place |
-| 1–9 | Hotbar |
-| Space | Jump |
-| R | Craft |
-| E | Inventory panel |
-| F5 / F9 | Save / Load |
+## Kontrol sentuh
+Joystick melayang (separuh kiri layar) · geser separuh kanan = kamera · tombol **Tambang** (tahan), **Pakai/Pasang**, **Lompat**, **Jongkok**, **Lari** (toggle; juga otomatis saat joystick penuh ke depan), **Terbang** (Creative), Inventaris, Kamera 1st/3rd, Jeda. Ketuk slot hotbar untuk memilih. Auto-jump untuk tangga 1 blok.
 
-## Android
+## Regenerasi aset/data
+`python tools/prepare_assets.py --src voxelnest_lite_assets_v03.zip && python tools/gen_ui_assets.py && python tools/gen_audio.py && python tools/build_content.py`
 
-```bash
-cargo ndk -t arm64-v8a -t armeabi-v7a -o android/app/src/main/jniLibs build --release
-```
-See `android/README.md`. Manifest is landscape + fullscreen.
-
-## Layout (clean)
-
-```
-src/                 Rust source (systems, world, ui, data)
-assets/textures/     blocks_atlas.png, items_atlas.png
-assets/models/       player + 5 Alpha mob GLBs
-data/                atlas JSON, asset inventory
-android/             Gradle skeleton (landscape)
-.github/workflows/   NDK + smoke CI
-tools/               validate_alpha.py
-```
-
-## License
-
-MIT (code). Asset pack under original terms.
+Cakupan PRD dan keterbatasan: lihat `docs/PRD_COVERAGE.md`.

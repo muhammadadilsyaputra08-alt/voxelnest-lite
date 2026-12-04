@@ -1,0 +1,1106 @@
+{
+ "crafting": [
+  {
+   "out": "oak_planks",
+   "count": 4,
+   "ingredients": [
+    [
+     "oak_log_item",
+     1
+    ]
+   ],
+   "station": "hand"
+  },
+  {
+   "out": "pine_planks",
+   "count": 4,
+   "ingredients": [
+    [
+     "pine_log",
+     1
+    ]
+   ],
+   "station": "hand"
+  },
+  {
+   "out": "amber_planks",
+   "count": 4,
+   "ingredients": [
+    [
+     "amber_log",
+     1
+    ]
+   ],
+   "station": "hand"
+  },
+  {
+   "out": "stick",
+   "count": 4,
+   "ingredients": [
+    [
+     "oak_planks",
+     2
+    ]
+   ],
+   "station": "hand"
+  },
+  {
+   "out": "workbench",
+   "count": 1,
+   "ingredients": [
+    [
+     "oak_planks",
+     4
+    ]
+   ],
+   "station": "hand"
+  },
+  {
+   "out": "wooden_axe",
+   "count": 1,
+   "ingredients": [
+    [
+     "oak_planks",
+     3
+    ],
+    [
+     "stick",
+     2
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "wooden_pickaxe",
+   "count": 1,
+   "ingredients": [
+    [
+     "oak_planks",
+     3
+    ],
+    [
+     "stick",
+     2
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "wooden_shovel",
+   "count": 1,
+   "ingredients": [
+    [
+     "oak_planks",
+     1
+    ],
+    [
+     "stick",
+     2
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "wooden_blade",
+   "count": 1,
+   "ingredients": [
+    [
+     "oak_planks",
+     2
+    ],
+    [
+     "stick",
+     1
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "wooden_hoe",
+   "count": 1,
+   "ingredients": [
+    [
+     "oak_planks",
+     2
+    ],
+    [
+     "stick",
+     2
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "stone_axe",
+   "count": 1,
+   "ingredients": [
+    [
+     "stone",
+     3
+    ],
+    [
+     "stick",
+     2
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "stone_pickaxe",
+   "count": 1,
+   "ingredients": [
+    [
+     "stone",
+     3
+    ],
+    [
+     "stick",
+     2
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "stone_shovel",
+   "count": 1,
+   "ingredients": [
+    [
+     "stone",
+     1
+    ],
+    [
+     "stick",
+     2
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "stone_blade",
+   "count": 1,
+   "ingredients": [
+    [
+     "stone",
+     2
+    ],
+    [
+     "stick",
+     1
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "stone_hoe",
+   "count": 1,
+   "ingredients": [
+    [
+     "stone",
+     2
+    ],
+    [
+     "stick",
+     2
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "iron_axe",
+   "count": 1,
+   "ingredients": [
+    [
+     "iron_ingot",
+     3
+    ],
+    [
+     "stick",
+     2
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "iron_pickaxe",
+   "count": 1,
+   "ingredients": [
+    [
+     "iron_ingot",
+     3
+    ],
+    [
+     "stick",
+     2
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "iron_shovel",
+   "count": 1,
+   "ingredients": [
+    [
+     "iron_ingot",
+     1
+    ],
+    [
+     "stick",
+     2
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "iron_blade",
+   "count": 1,
+   "ingredients": [
+    [
+     "iron_ingot",
+     2
+    ],
+    [
+     "stick",
+     1
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "iron_hoe",
+   "count": 1,
+   "ingredients": [
+    [
+     "iron_ingot",
+     2
+    ],
+    [
+     "stick",
+     2
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "stone_furnace",
+   "count": 1,
+   "ingredients": [
+    [
+     "stone",
+     8
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "torch_item",
+   "count": 4,
+   "ingredients": [
+    [
+     "stick",
+     1
+    ],
+    [
+     "coal",
+     1
+    ]
+   ],
+   "station": "hand"
+  },
+  {
+   "out": "stone_bricks",
+   "count": 4,
+   "ingredients": [
+    [
+     "stone",
+     4
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "hunting_bow",
+   "count": 1,
+   "ingredients": [
+    [
+     "stick",
+     3
+    ],
+    [
+     "fiber",
+     3
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "stone_bolt",
+   "count": 4,
+   "ingredients": [
+    [
+     "flint",
+     1
+    ],
+    [
+     "stick",
+     1
+    ],
+    [
+     "feather",
+     1
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "wooden_shield",
+   "count": 1,
+   "ingredients": [
+    [
+     "oak_planks",
+     6
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "iron_shield",
+   "count": 1,
+   "ingredients": [
+    [
+     "iron_ingot",
+     5
+    ],
+    [
+     "oak_planks",
+     1
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "leather_cap",
+   "count": 1,
+   "ingredients": [
+    [
+     "leather",
+     5
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "leather_tunic",
+   "count": 1,
+   "ingredients": [
+    [
+     "leather",
+     8
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "leather_pants",
+   "count": 1,
+   "ingredients": [
+    [
+     "leather",
+     7
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "leather_boots",
+   "count": 1,
+   "ingredients": [
+    [
+     "leather",
+     4
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "iron_helmet",
+   "count": 1,
+   "ingredients": [
+    [
+     "iron_ingot",
+     5
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "iron_chestplate",
+   "count": 1,
+   "ingredients": [
+    [
+     "iron_ingot",
+     8
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "iron_leggings",
+   "count": 1,
+   "ingredients": [
+    [
+     "iron_ingot",
+     7
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "iron_boots",
+   "count": 1,
+   "ingredients": [
+    [
+     "iron_ingot",
+     4
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "oak_door",
+   "count": 1,
+   "ingredients": [
+    [
+     "oak_planks",
+     6
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "reinforced_door",
+   "count": 1,
+   "ingredients": [
+    [
+     "iron_ingot",
+     3
+    ],
+    [
+     "oak_planks",
+     3
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "hatch",
+   "count": 2,
+   "ingredients": [
+    [
+     "oak_planks",
+     3
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "ladder",
+   "count": 3,
+   "ingredients": [
+    [
+     "stick",
+     7
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "storage_crate",
+   "count": 1,
+   "ingredients": [
+    [
+     "oak_planks",
+     8
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "bed",
+   "count": 1,
+   "ingredients": [
+    [
+     "oak_planks",
+     3
+    ],
+    [
+     "wool",
+     3
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "pine_planks",
+   "count": 4,
+   "ingredients": [
+    [
+     "pine_log",
+     1
+    ]
+   ],
+   "station": "hand"
+  },
+  {
+   "out": "rope",
+   "count": 1,
+   "ingredients": [
+    [
+     "fiber",
+     3
+    ]
+   ],
+   "station": "hand"
+  },
+  {
+   "out": "tinted_glass",
+   "count": 2,
+   "ingredients": [
+    [
+     "clear_glass",
+     2
+    ],
+    [
+     "coal",
+     1
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "marble",
+   "count": 2,
+   "ingredients": [
+    [
+     "quartz",
+     2
+    ],
+    [
+     "stone",
+     2
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "polished_stone",
+   "count": 2,
+   "ingredients": [
+    [
+     "stone",
+     2
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "mossy_bricks",
+   "count": 2,
+   "ingredients": [
+    [
+     "stone_bricks",
+     2
+    ],
+    [
+     "soft_moss",
+     1
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "sandstone",
+   "count": 2,
+   "ingredients": [
+    [
+     "sand",
+     4
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "hanging_lantern",
+   "count": 1,
+   "ingredients": [
+    [
+     "iron_ingot",
+     1
+    ],
+    [
+     "torch_item",
+     1
+    ],
+    [
+     "rope",
+     1
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "luminite_lamp",
+   "count": 1,
+   "ingredients": [
+    [
+     "luminite_shard",
+     3
+    ],
+    [
+     "clear_glass",
+     1
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "luminite_glass",
+   "count": 2,
+   "ingredients": [
+    [
+     "luminite_shard",
+     1
+    ],
+    [
+     "clear_glass",
+     2
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "portable_lantern",
+   "count": 1,
+   "ingredients": [
+    [
+     "iron_ingot",
+     1
+    ],
+    [
+     "torch_item",
+     1
+    ],
+    [
+     "clear_glass",
+     1
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "rain_collector",
+   "count": 1,
+   "ingredients": [
+    [
+     "iron_ingot",
+     3
+    ],
+    [
+     "oak_planks",
+     2
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "compost_bin",
+   "count": 1,
+   "ingredients": [
+    [
+     "oak_planks",
+     6
+    ],
+    [
+     "fiber",
+     2
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "water_bucket",
+   "count": 1,
+   "ingredients": [
+    [
+     "iron_ingot",
+     3
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "compass",
+   "count": 1,
+   "ingredients": [
+    [
+     "iron_ingot",
+     3
+    ],
+    [
+     "luminite_shard",
+     1
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "pocket_clock",
+   "count": 1,
+   "ingredients": [
+    [
+     "gold_ingot",
+     3
+    ],
+    [
+     "quartz",
+     1
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "map_fragment",
+   "count": 1,
+   "ingredients": [
+    [
+     "fiber",
+     4
+    ],
+    [
+     "coal",
+     1
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "seed_pouch",
+   "count": 1,
+   "ingredients": [
+    [
+     "leather",
+     2
+    ],
+    [
+     "rope",
+     1
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "repair_kit",
+   "count": 1,
+   "ingredients": [
+    [
+     "iron_ingot",
+     1
+    ],
+    [
+     "leather",
+     1
+    ],
+    [
+     "stick",
+     2
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "creature_lure",
+   "count": 4,
+   "ingredients": [
+    [
+     "wild_berries",
+     1
+    ],
+    [
+     "wheat_seeds",
+     1
+    ],
+    [
+     "fiber",
+     1
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "bread",
+   "count": 1,
+   "ingredients": [
+    [
+     "wheat_seeds",
+     3
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "mushroom_stew",
+   "count": 1,
+   "ingredients": [
+    [
+     "red_mushroom",
+     1
+    ],
+    [
+     "blue_mushroom",
+     1
+    ],
+    [
+     "fresh_water",
+     1
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "dried_fruit",
+   "count": 2,
+   "ingredients": [
+    [
+     "apple",
+     1
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "herbal_tea",
+   "count": 1,
+   "ingredients": [
+    [
+     "fresh_water",
+     1
+    ],
+    [
+     "wild_flower",
+     1
+    ],
+    [
+     "fiber",
+     1
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "fresh_water",
+   "count": 2,
+   "ingredients": [
+    [
+     "water_bucket",
+     1
+    ]
+   ],
+   "station": "hand"
+  },
+  {
+   "out": "bone_meal",
+   "count": 3,
+   "ingredients": [
+    [
+     "bone",
+     1
+    ]
+   ],
+   "station": "hand"
+  },
+  {
+   "out": "organic_fertilizer",
+   "count": 1,
+   "ingredients": [
+    [
+     "fiber",
+     4
+    ],
+    [
+     "wild_berries",
+     1
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "wind_chime",
+   "count": 1,
+   "ingredients": [
+    [
+     "iron_ingot",
+     1
+    ],
+    [
+     "stick",
+     2
+    ],
+    [
+     "rope",
+     1
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "echo_stone",
+   "count": 1,
+   "ingredients": [
+    [
+     "stone",
+     2
+    ],
+    [
+     "quartz",
+     1
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "memory_crystal",
+   "count": 1,
+   "ingredients": [
+    [
+     "quartz",
+     2
+    ],
+    [
+     "luminite_shard",
+     1
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "pulse_crystal",
+   "count": 1,
+   "ingredients": [
+    [
+     "quartz",
+     2
+    ],
+    [
+     "luminite_shard",
+     1
+    ],
+    [
+     "coal",
+     1
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "thermal_rock",
+   "count": 1,
+   "ingredients": [
+    [
+     "stone",
+     2
+    ],
+    [
+     "ember_gel",
+     1
+    ]
+   ],
+   "station": "workbench"
+  },
+  {
+   "out": "soft_moss",
+   "count": 2,
+   "ingredients": [
+    [
+     "glow_moss",
+     1
+    ],
+    [
+     "fiber",
+     1
+    ]
+   ],
+   "station": "workbench"
+  }
+ ],
+ "smelting": [
+  {
+   "input": "iron_ore_item",
+   "output": "iron_ingot",
+   "time": 10
+  },
+  {
+   "input": "copper_vein",
+   "output": "copper_ingot",
+   "time": 10
+  },
+  {
+   "input": "gold_ore",
+   "output": "gold_ingot",
+   "time": 12
+  },
+  {
+   "input": "raw_meat",
+   "output": "cooked_meat",
+   "time": 8
+  },
+  {
+   "input": "clay_lump",
+   "output": "fired_bricks",
+   "time": 8
+  },
+  {
+   "input": "sand",
+   "output": "clear_glass",
+   "time": 8
+  },
+  {
+   "input": "hide",
+   "output": "leather",
+   "time": 6
+  },
+  {
+   "input": "cave_hide",
+   "output": "leather",
+   "time": 8
+  },
+  {
+   "input": "oak_log_item",
+   "output": "coal",
+   "time": 10
+  },
+  {
+   "input": "wild_berries",
+   "output": "dried_fruit",
+   "time": 6
+  },
+  {
+   "input": "pine_log",
+   "output": "coal",
+   "time": 10
+  }
+ ],
+ "compost": {
+  "accept": [
+   "fiber",
+   "wild_berries",
+   "apple",
+   "carrot",
+   "wheat_seeds",
+   "oak_leaves",
+   "tall_grass",
+   "roots",
+   "red_mushroom",
+   "blue_mushroom"
+  ],
+  "per_fertilizer": 4
+ }
+}

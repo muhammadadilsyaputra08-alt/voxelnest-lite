@@ -1,0 +1,766 @@
+[
+ {
+  "id": "meadow_deer",
+  "name": "Meadow Deer",
+  "category": "passive",
+  "health": 10,
+  "walk_speed": 1.2,
+  "run_speed": 4.6,
+  "detect_range": 9,
+  "habitat": [
+   "plains",
+   "forest"
+  ],
+  "alpha_core": true,
+  "hitbox": [
+   0.375,
+   1.688,
+   1.312
+  ],
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "eat",
+   "sleep",
+   "death"
+  ],
+  "can_fly": false,
+  "model": "models/mobs/meadow_deer.glb",
+  "ai": "skittish",
+  "group": 4,
+  "drops": [
+   {
+    "item": "hide",
+    "min": 1,
+    "max": 2,
+    "chance": 1
+   },
+   {
+    "item": "raw_meat",
+    "min": 1,
+    "max": 2,
+    "chance": 1
+   }
+  ],
+  "sound": "deer",
+  "lure": "carrot"
+ },
+ {
+  "id": "cluckbird",
+  "name": "Cluckbird",
+  "category": "passive",
+  "health": 4,
+  "walk_speed": 1.0,
+  "run_speed": 3.4,
+  "detect_range": 6,
+  "habitat": [
+   "plains",
+   "forest"
+  ],
+  "alpha_core": true,
+  "hitbox": [
+   0.5,
+   1.062,
+   0.875
+  ],
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "eat",
+   "sleep",
+   "death"
+  ],
+  "can_fly": false,
+  "model": "models/mobs/cluckbird.glb",
+  "ai": "flock",
+  "group": 5,
+  "drops": [
+   {
+    "item": "feather",
+    "min": 1,
+    "max": 2,
+    "chance": 1
+   },
+   {
+    "item": "raw_meat",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ],
+  "sound": "cluck",
+  "lure": "wheat_seeds",
+  "produces": {
+   "item": "egg",
+   "every": 240
+  }
+ },
+ {
+  "id": "woolly_sheep",
+  "name": "Woolly Sheep",
+  "category": "passive",
+  "health": 8,
+  "walk_speed": 0.9,
+  "run_speed": 3.4,
+  "detect_range": 7,
+  "habitat": [
+   "plains",
+   "mountain"
+  ],
+  "alpha_core": false,
+  "hitbox": [
+   0.5,
+   0.938,
+   1.188
+  ],
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "eat",
+   "sleep",
+   "death"
+  ],
+  "can_fly": false,
+  "model": "models/mobs/woolly_sheep.glb",
+  "ai": "follow",
+  "group": 4,
+  "drops": [
+   {
+    "item": "raw_meat",
+    "min": 1,
+    "max": 2,
+    "chance": 1
+   }
+  ],
+  "sound": "sheep",
+  "lure": "wheat_seeds",
+  "produces": {
+   "item": "wool",
+   "every": 300,
+   "shear": true
+  }
+ },
+ {
+  "id": "burrow_rabbit",
+  "name": "Burrow Rabbit",
+  "category": "passive",
+  "health": 3,
+  "walk_speed": 1.3,
+  "run_speed": 5.2,
+  "detect_range": 8,
+  "habitat": [
+   "plains",
+   "desert",
+   "forest"
+  ],
+  "alpha_core": false,
+  "hitbox": [
+   0.375,
+   0.812,
+   0.75
+  ],
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "eat",
+   "sleep",
+   "death"
+  ],
+  "can_fly": false,
+  "model": "models/mobs/burrow_rabbit.glb",
+  "ai": "hider",
+  "group": 2,
+  "drops": [
+   {
+    "item": "hide",
+    "min": 1,
+    "max": 1,
+    "chance": 0.6
+   },
+   {
+    "item": "raw_meat",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ],
+  "sound": "rabbit",
+  "lure": "carrot"
+ },
+ {
+  "id": "pond_duck",
+  "name": "Pond Duck",
+  "category": "passive",
+  "health": 4,
+  "walk_speed": 0.9,
+  "run_speed": 3.0,
+  "detect_range": 6,
+  "habitat": [
+   "water"
+  ],
+  "alpha_core": false,
+  "hitbox": [
+   0.5,
+   0.875,
+   0.938
+  ],
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "eat",
+   "sleep",
+   "death"
+  ],
+  "can_fly": false,
+  "model": "models/mobs/pond_duck.glb",
+  "ai": "aquatic_flock",
+  "group": 4,
+  "drops": [
+   {
+    "item": "feather",
+    "min": 1,
+    "max": 2,
+    "chance": 1
+   },
+   {
+    "item": "raw_meat",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ],
+  "sound": "duck",
+  "produces": {
+   "item": "egg",
+   "every": 300
+  }
+ },
+ {
+  "id": "timber_bear",
+  "name": "Timber Bear",
+  "category": "neutral",
+  "health": 30,
+  "walk_speed": 1.0,
+  "run_speed": 4.4,
+  "detect_range": 10,
+  "habitat": [
+   "forest",
+   "mountain"
+  ],
+  "alpha_core": true,
+  "hitbox": [
+   0.75,
+   1.438,
+   1.625
+  ],
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "eat",
+   "attack",
+   "sleep",
+   "death"
+  ],
+  "can_fly": false,
+  "model": "models/mobs/timber_bear.glb",
+  "ai": "territorial",
+  "damage": 6,
+  "attack_range": 1.9,
+  "group": 1,
+  "drops": [
+   {
+    "item": "leather",
+    "min": 1,
+    "max": 2,
+    "chance": 1
+   },
+   {
+    "item": "raw_meat",
+    "min": 2,
+    "max": 3,
+    "chance": 1
+   }
+  ],
+  "sound": "bear",
+  "lure": "wild_berries"
+ },
+ {
+  "id": "dusk_wolf",
+  "name": "Dusk Wolf",
+  "category": "neutral",
+  "health": 14,
+  "walk_speed": 1.5,
+  "run_speed": 5.4,
+  "detect_range": 12,
+  "habitat": [
+   "forest",
+   "plains",
+   "mountain"
+  ],
+  "alpha_core": false,
+  "hitbox": [
+   0.375,
+   1.25,
+   1.438
+  ],
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "eat",
+   "attack",
+   "sleep",
+   "death"
+  ],
+  "can_fly": false,
+  "model": "models/mobs/dusk_wolf.glb",
+  "ai": "pack",
+  "damage": 3,
+  "attack_range": 1.6,
+  "group": 4,
+  "drops": [
+   {
+    "item": "leather",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   },
+   {
+    "item": "raw_meat",
+    "min": 1,
+    "max": 2,
+    "chance": 1
+   }
+  ],
+  "sound": "wolf"
+ },
+ {
+  "id": "amber_bee",
+  "name": "Amber Bee",
+  "category": "neutral",
+  "health": 3,
+  "walk_speed": 1.6,
+  "run_speed": 3.2,
+  "detect_range": 8,
+  "habitat": [
+   "forest",
+   "plains"
+  ],
+  "alpha_core": false,
+  "hitbox": [
+   0.5,
+   0.438,
+   0.625
+  ],
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "eat",
+   "attack",
+   "fly",
+   "sleep",
+   "death"
+  ],
+  "can_fly": true,
+  "model": "models/mobs/amber_bee.glb",
+  "ai": "pollinator",
+  "damage": 1,
+  "attack_range": 0.9,
+  "group": 3,
+  "drops": [
+   {
+    "item": "nectar",
+    "min": 1,
+    "max": 1,
+    "chance": 0.5
+   }
+  ],
+  "sound": "bee"
+ },
+ {
+  "id": "cave_bat",
+  "name": "Cave Bat",
+  "category": "neutral",
+  "health": 4,
+  "walk_speed": 1.5,
+  "run_speed": 3.8,
+  "detect_range": 7,
+  "habitat": [
+   "cave"
+  ],
+  "alpha_core": false,
+  "hitbox": [
+   1.125,
+   0.375,
+   0.375
+  ],
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "eat",
+   "attack",
+   "fly",
+   "sleep",
+   "death"
+  ],
+  "can_fly": true,
+  "model": "models/mobs/cave_bat.glb",
+  "ai": "hanger",
+  "damage": 1,
+  "attack_range": 0.9,
+  "group": 4,
+  "drops": [],
+  "sound": "bat"
+ },
+ {
+  "id": "stone_turtle",
+  "name": "Stone Turtle",
+  "category": "neutral",
+  "health": 12,
+  "walk_speed": 0.35,
+  "run_speed": 0.9,
+  "detect_range": 5,
+  "habitat": [
+   "mountain",
+   "water_edge"
+  ],
+  "alpha_core": false,
+  "hitbox": [
+   0.75,
+   0.562,
+   1.25
+  ],
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "eat",
+   "sleep",
+   "death"
+  ],
+  "can_fly": false,
+  "model": "models/mobs/stone_turtle.glb",
+  "ai": "shell",
+  "group": 1,
+  "drops": [
+   {
+    "item": "stone_fragment",
+    "min": 1,
+    "max": 2,
+    "chance": 1
+   },
+   {
+    "item": "shell_plate",
+    "min": 1,
+    "max": 1,
+    "chance": 0.6
+   }
+  ],
+  "sound": "turtle"
+ },
+ {
+  "id": "hollow_walker",
+  "name": "Hollow Walker",
+  "category": "hostile",
+  "health": 18,
+  "walk_speed": 0.9,
+  "run_speed": 1.9,
+  "detect_range": 14,
+  "habitat": [
+   "plains",
+   "forest"
+  ],
+  "alpha_core": true,
+  "hitbox": [
+   0.75,
+   1.75,
+   0.375
+  ],
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "eat",
+   "attack",
+   "sleep",
+   "death"
+  ],
+  "can_fly": false,
+  "model": "models/mobs/hollow_walker.glb",
+  "ai": "persistent",
+  "damage": 4,
+  "attack_range": 1.6,
+  "night_only": true,
+  "drops": [
+   {
+    "item": "bone",
+    "min": 0,
+    "max": 1,
+    "chance": 0.5
+   },
+   {
+    "item": "hollow_fragment",
+    "min": 1,
+    "max": 1,
+    "chance": 0.5
+   }
+  ],
+  "sound": "hollow",
+  "light_fear": 11
+ },
+ {
+  "id": "thorn_crawler",
+  "name": "Thorn Crawler",
+  "category": "hostile",
+  "health": 10,
+  "walk_speed": 2.0,
+  "run_speed": 4.8,
+  "detect_range": 12,
+  "habitat": [
+   "forest",
+   "cave"
+  ],
+  "alpha_core": true,
+  "hitbox": [
+   0.75,
+   0.5,
+   1.375
+  ],
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "eat",
+   "attack",
+   "sleep",
+   "death"
+  ],
+  "can_fly": false,
+  "model": "models/mobs/thorn_crawler.glb",
+  "ai": "skirmisher",
+  "damage": 3,
+  "attack_range": 1.4,
+  "drops": [
+   {
+    "item": "thorn_fragment",
+    "min": 1,
+    "max": 2,
+    "chance": 0.8
+   },
+   {
+    "item": "fiber",
+    "min": 0,
+    "max": 2,
+    "chance": 0.6
+   }
+  ],
+  "sound": "crawler"
+ },
+ {
+  "id": "bone_ranger",
+  "name": "Bone Ranger",
+  "category": "hostile",
+  "health": 16,
+  "walk_speed": 1.1,
+  "run_speed": 2.6,
+  "detect_range": 18,
+  "habitat": [
+   "mountain",
+   "cave"
+  ],
+  "alpha_core": false,
+  "hitbox": [
+   0.625,
+   1.562,
+   0.562
+  ],
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "eat",
+   "attack",
+   "sleep",
+   "death"
+  ],
+  "can_fly": false,
+  "model": "models/mobs/bone_ranger.glb",
+  "ai": "ranged",
+  "damage": 4,
+  "attack_range": 14,
+  "drops": [
+   {
+    "item": "bone",
+    "min": 1,
+    "max": 2,
+    "chance": 1
+   },
+   {
+    "item": "feather",
+    "min": 0,
+    "max": 1,
+    "chance": 0.4
+   },
+   {
+    "item": "stone_bolt",
+    "min": 0,
+    "max": 3,
+    "chance": 0.6
+   }
+  ],
+  "sound": "bone"
+ },
+ {
+  "id": "cave_stalker",
+  "name": "Cave Stalker",
+  "category": "hostile",
+  "health": 14,
+  "walk_speed": 1.2,
+  "run_speed": 3.8,
+  "detect_range": 14,
+  "habitat": [
+   "deep_cave"
+  ],
+  "alpha_core": false,
+  "hitbox": [
+   0.625,
+   0.625,
+   1.438
+  ],
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "eat",
+   "attack",
+   "sleep",
+   "death"
+  ],
+  "can_fly": false,
+  "model": "models/mobs/cave_stalker.glb",
+  "ai": "ambusher",
+  "damage": 4,
+  "attack_range": 1.7,
+  "drops": [
+   {
+    "item": "cave_hide",
+    "min": 1,
+    "max": 1,
+    "chance": 0.7
+   },
+   {
+    "item": "dark_crystal_fragment",
+    "min": 0,
+    "max": 1,
+    "chance": 0.4
+   }
+  ],
+  "sound": "stalker",
+  "light_fear": 8
+ },
+ {
+  "id": "ember_slime",
+  "name": "Ember Slime",
+  "category": "hostile",
+  "health": 10,
+  "walk_speed": 1.0,
+  "run_speed": 1.0,
+  "detect_range": 11,
+  "habitat": [
+   "hot_cave"
+  ],
+  "alpha_core": false,
+  "hitbox": [
+   0.625,
+   0.562,
+   0.625
+  ],
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "eat",
+   "attack",
+   "sleep",
+   "death"
+  ],
+  "can_fly": false,
+  "model": "models/mobs/ember_slime.glb",
+  "ai": "bouncer",
+  "damage": 3,
+  "attack_range": 1.2,
+  "drops": [
+   {
+    "item": "ember_gel",
+    "min": 1,
+    "max": 2,
+    "chance": 1
+   },
+   {
+    "item": "thermal_fragment",
+    "min": 0,
+    "max": 1,
+    "chance": 0.4
+   }
+  ],
+  "sound": "slime"
+ },
+ {
+  "id": "night_howler",
+  "name": "Night Howler",
+  "category": "hostile",
+  "health": 20,
+  "walk_speed": 1.0,
+  "run_speed": 3.3,
+  "detect_range": 20,
+  "habitat": [
+   "plains",
+   "forest"
+  ],
+  "alpha_core": false,
+  "hitbox": [
+   0.75,
+   1.875,
+   0.562
+  ],
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "eat",
+   "attack",
+   "sleep",
+   "death"
+  ],
+  "can_fly": false,
+  "model": "models/mobs/night_howler.glb",
+  "ai": "sound_reactive",
+  "damage": 5,
+  "attack_range": 1.8,
+  "night_only": true,
+  "drops": [
+   {
+    "item": "howler_fang",
+    "min": 1,
+    "max": 1,
+    "chance": 0.6
+   },
+   {
+    "item": "dark_fiber",
+    "min": 1,
+    "max": 2,
+    "chance": 0.7
+   }
+  ],
+  "sound": "howler",
+  "light_fear": 0
+ }
+]

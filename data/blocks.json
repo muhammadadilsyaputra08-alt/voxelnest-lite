@@ -1,0 +1,2214 @@
+[
+ {
+  "id": "grass_block",
+  "name": "Verdant Soil",
+  "category": "Natural Blocks",
+  "alpha_core": true,
+  "render": "cube",
+  "tiles": {
+   "top": "grass_block_top",
+   "side": "grass_block_side",
+   "bottom": "grass_block_bottom"
+  },
+  "hardness": 0.6,
+  "tool": "shovel",
+  "tier": 0,
+  "sound": "grass",
+  "light": 0,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": null,
+  "drops": [
+   {
+    "item": "dirt",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "dirt",
+  "name": "Earth Block",
+  "category": "Natural Blocks",
+  "alpha_core": true,
+  "render": "cube",
+  "tiles": {
+   "top": "dirt",
+   "side": "dirt",
+   "bottom": "dirt"
+  },
+  "hardness": 0.5,
+  "tool": "shovel",
+  "tier": 0,
+  "sound": "dirt",
+  "light": 0,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": null,
+  "drops": [
+   {
+    "item": "dirt",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "coarse_dirt",
+  "name": "Dry Earth",
+  "category": "Natural Blocks",
+  "alpha_core": false,
+  "render": "cube",
+  "tiles": {
+   "top": "coarse_dirt",
+   "side": "coarse_dirt",
+   "bottom": "coarse_dirt"
+  },
+  "hardness": 0.6,
+  "tool": "shovel",
+  "tier": 0,
+  "sound": "dirt",
+  "light": 0,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": null,
+  "drops": [
+   {
+    "item": "coarse_dirt",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "stone",
+  "name": "Slate Stone",
+  "category": "Natural Blocks",
+  "alpha_core": true,
+  "render": "cube",
+  "tiles": {
+   "top": "stone",
+   "side": "stone",
+   "bottom": "stone"
+  },
+  "hardness": 1.5,
+  "tool": "pickaxe",
+  "tier": 0,
+  "sound": "stone",
+  "light": 0,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": null,
+  "drops": [
+   {
+    "item": "stone",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "deep_stone",
+  "name": "Deep Slate",
+  "category": "Natural Blocks",
+  "alpha_core": false,
+  "render": "cube",
+  "tiles": {
+   "top": "deep_stone",
+   "side": "deep_stone",
+   "bottom": "deep_stone"
+  },
+  "hardness": 3,
+  "tool": "pickaxe",
+  "tier": 1,
+  "sound": "stone",
+  "light": 0,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": null,
+  "drops": [
+   {
+    "item": "deep_stone",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "sand",
+  "name": "Fine Sand",
+  "category": "Natural Blocks",
+  "alpha_core": true,
+  "render": "cube",
+  "tiles": {
+   "top": "sand",
+   "side": "sand",
+   "bottom": "sand"
+  },
+  "hardness": 0.5,
+  "tool": "shovel",
+  "tier": 0,
+  "sound": "sand",
+  "light": 0,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": null,
+  "drops": [
+   {
+    "item": "sand",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "red_sand",
+  "name": "Ember Sand",
+  "category": "Natural Blocks",
+  "alpha_core": false,
+  "render": "cube",
+  "tiles": {
+   "top": "red_sand",
+   "side": "red_sand",
+   "bottom": "red_sand"
+  },
+  "hardness": 0.5,
+  "tool": "shovel",
+  "tier": 0,
+  "sound": "sand",
+  "light": 0,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": null,
+  "drops": [
+   {
+    "item": "red_sand",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "gravel",
+  "name": "Loose Gravel",
+  "category": "Natural Blocks",
+  "alpha_core": false,
+  "render": "cube",
+  "tiles": {
+   "top": "gravel",
+   "side": "gravel",
+   "bottom": "gravel"
+  },
+  "hardness": 0.6,
+  "tool": "shovel",
+  "tier": 0,
+  "sound": "gravel",
+  "light": 0,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": null,
+  "drops": [
+   {
+    "item": "flint",
+    "min": 1,
+    "max": 1,
+    "chance": 0.15
+   },
+   {
+    "item": "gravel",
+    "min": 1,
+    "max": 1,
+    "chance": 0.85
+   }
+  ]
+ },
+ {
+  "id": "clay",
+  "name": "Soft Clay",
+  "category": "Natural Blocks",
+  "alpha_core": false,
+  "render": "cube",
+  "tiles": {
+   "top": "clay",
+   "side": "clay",
+   "bottom": "clay"
+  },
+  "hardness": 0.6,
+  "tool": "shovel",
+  "tier": 0,
+  "sound": "dirt",
+  "light": 0,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": null,
+  "drops": [
+   {
+    "item": "clay_lump",
+    "min": 3,
+    "max": 4,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "bedrock",
+  "name": "Core Rock",
+  "category": "Natural Blocks",
+  "alpha_core": false,
+  "render": "cube",
+  "tiles": {
+   "top": "bedrock",
+   "side": "bedrock",
+   "bottom": "bedrock"
+  },
+  "hardness": -1,
+  "tool": "pickaxe",
+  "tier": 0,
+  "sound": "stone",
+  "light": 0,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": null,
+  "drops": [
+   {
+    "item": "bedrock",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "snow",
+  "name": "Snow Layer",
+  "category": "Natural Blocks",
+  "alpha_core": false,
+  "render": "cube",
+  "tiles": {
+   "top": "snow",
+   "side": "snow",
+   "bottom": "snow"
+  },
+  "hardness": 0.2,
+  "tool": "shovel",
+  "tier": 0,
+  "sound": "snow",
+  "light": 0,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": null,
+  "drops": []
+ },
+ {
+  "id": "ice",
+  "name": "Frozen Water",
+  "category": "Natural Blocks",
+  "alpha_core": false,
+  "render": "cube",
+  "tiles": {
+   "top": "ice",
+   "side": "ice",
+   "bottom": "ice"
+  },
+  "hardness": 0.5,
+  "tool": "pickaxe",
+  "tier": 0,
+  "sound": "glass",
+  "light": 0,
+  "solid": true,
+  "transparent": true,
+  "blend": true,
+  "interact": null,
+  "drops": []
+ },
+ {
+  "id": "oak_log",
+  "name": "Oakwood Log",
+  "category": "Wood & Vegetation Blocks",
+  "alpha_core": true,
+  "render": "cube",
+  "tiles": {
+   "top": "oak_log_top",
+   "side": "oak_log_side",
+   "bottom": "oak_log_bottom"
+  },
+  "hardness": 2,
+  "tool": "axe",
+  "tier": 0,
+  "sound": "wood",
+  "light": 0,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": null,
+  "drops": [
+   {
+    "item": "oak_log_item",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ],
+  "item": "oak_log_item"
+ },
+ {
+  "id": "pine_log",
+  "name": "Frostpine Log",
+  "category": "Wood & Vegetation Blocks",
+  "alpha_core": false,
+  "render": "cube",
+  "tiles": {
+   "top": "pine_log_top",
+   "side": "pine_log_side",
+   "bottom": "pine_log_bottom"
+  },
+  "hardness": 2,
+  "tool": "axe",
+  "tier": 0,
+  "sound": "wood",
+  "light": 0,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": null,
+  "fuel": 15,
+  "drops": [
+   {
+    "item": "pine_log",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "amber_log",
+  "name": "Amberwood Log",
+  "category": "Wood & Vegetation Blocks",
+  "alpha_core": false,
+  "render": "cube",
+  "tiles": {
+   "top": "amber_log_top",
+   "side": "amber_log_side",
+   "bottom": "amber_log_bottom"
+  },
+  "hardness": 2,
+  "tool": "axe",
+  "tier": 0,
+  "sound": "wood",
+  "light": 0,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": null,
+  "drops": [
+   {
+    "item": "amber_log",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   },
+   {
+    "item": "amber_gem",
+    "min": 1,
+    "max": 1,
+    "chance": 0.25
+   }
+  ],
+  "fuel": 15
+ },
+ {
+  "id": "hollow_log",
+  "name": "Hollowwood Log",
+  "category": "Wood & Vegetation Blocks",
+  "alpha_core": false,
+  "render": "cube",
+  "tiles": {
+   "top": "hollow_log_top",
+   "side": "hollow_log_side",
+   "bottom": "hollow_log_bottom"
+  },
+  "hardness": 1.5,
+  "tool": "axe",
+  "tier": 0,
+  "sound": "wood",
+  "light": 0,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": null,
+  "fuel": 12,
+  "drops": [
+   {
+    "item": "hollow_log",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "oak_leaves",
+  "name": "Oak Leaves",
+  "category": "Wood & Vegetation Blocks",
+  "alpha_core": true,
+  "render": "cube",
+  "tiles": {
+   "top": "oak_leaves",
+   "side": "oak_leaves",
+   "bottom": "oak_leaves"
+  },
+  "hardness": 0.2,
+  "tool": "hand",
+  "tier": 0,
+  "sound": "leaves",
+  "light": 0,
+  "solid": true,
+  "transparent": true,
+  "blend": false,
+  "interact": null,
+  "drops": [
+   {
+    "item": "apple",
+    "min": 1,
+    "max": 1,
+    "chance": 0.06
+   },
+   {
+    "item": "oak_sapling",
+    "min": 1,
+    "max": 1,
+    "chance": 0.08
+   },
+   {
+    "item": "stick",
+    "min": 1,
+    "max": 2,
+    "chance": 0.1
+   }
+  ]
+ },
+ {
+  "id": "pine_leaves",
+  "name": "Frostpine Leaves",
+  "category": "Wood & Vegetation Blocks",
+  "alpha_core": false,
+  "render": "cube",
+  "tiles": {
+   "top": "pine_leaves",
+   "side": "pine_leaves",
+   "bottom": "pine_leaves"
+  },
+  "hardness": 0.2,
+  "tool": "hand",
+  "tier": 0,
+  "sound": "leaves",
+  "light": 0,
+  "solid": true,
+  "transparent": true,
+  "blend": false,
+  "interact": null,
+  "drops": [
+   {
+    "item": "pine_sapling",
+    "min": 1,
+    "max": 1,
+    "chance": 0.08
+   },
+   {
+    "item": "stick",
+    "min": 1,
+    "max": 2,
+    "chance": 0.1
+   }
+  ]
+ },
+ {
+  "id": "amber_leaves",
+  "name": "Amber Leaves",
+  "category": "Wood & Vegetation Blocks",
+  "alpha_core": false,
+  "render": "cube",
+  "tiles": {
+   "top": "amber_leaves",
+   "side": "amber_leaves",
+   "bottom": "amber_leaves"
+  },
+  "hardness": 0.2,
+  "tool": "hand",
+  "tier": 0,
+  "sound": "leaves",
+  "light": 0,
+  "solid": true,
+  "transparent": true,
+  "blend": false,
+  "interact": null,
+  "drops": [
+   {
+    "item": "amber_gem",
+    "min": 1,
+    "max": 1,
+    "chance": 0.03
+   },
+   {
+    "item": "stick",
+    "min": 1,
+    "max": 2,
+    "chance": 0.1
+   }
+  ]
+ },
+ {
+  "id": "roots",
+  "name": "Forest Roots",
+  "category": "Wood & Vegetation Blocks",
+  "alpha_core": false,
+  "render": "cross",
+  "tiles": {
+   "top": "roots_sprite",
+   "side": "roots_sprite",
+   "bottom": "roots_sprite"
+  },
+  "hardness": 0.1,
+  "tool": "hand",
+  "tier": 0,
+  "sound": "grass",
+  "light": 0,
+  "solid": false,
+  "transparent": true,
+  "blend": false,
+  "interact": null,
+  "drops": [
+   {
+    "item": "fiber",
+    "min": 1,
+    "max": 2,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "vines",
+  "name": "Hanging Vines",
+  "category": "Wood & Vegetation Blocks",
+  "alpha_core": false,
+  "render": "cross",
+  "tiles": {
+   "top": "vines_sprite",
+   "side": "vines_sprite",
+   "bottom": "vines_sprite"
+  },
+  "hardness": 0.1,
+  "tool": "hand",
+  "tier": 0,
+  "sound": "grass",
+  "light": 0,
+  "solid": false,
+  "transparent": true,
+  "blend": false,
+  "interact": null,
+  "drops": [
+   {
+    "item": "fiber",
+    "min": 1,
+    "max": 1,
+    "chance": 0.7
+   }
+  ]
+ },
+ {
+  "id": "dry_bush",
+  "name": "Dry Bush",
+  "category": "Wood & Vegetation Blocks",
+  "alpha_core": false,
+  "render": "cross",
+  "tiles": {
+   "top": "dry_bush_sprite",
+   "side": "dry_bush_sprite",
+   "bottom": "dry_bush_sprite"
+  },
+  "hardness": 0,
+  "tool": "hand",
+  "tier": 0,
+  "sound": "grass",
+  "light": 0,
+  "solid": false,
+  "transparent": true,
+  "blend": false,
+  "interact": null,
+  "drops": [
+   {
+    "item": "stick",
+    "min": 1,
+    "max": 2,
+    "chance": 0.8
+   }
+  ]
+ },
+ {
+  "id": "tall_grass",
+  "name": "Tall Grass",
+  "category": "Wood & Vegetation Blocks",
+  "alpha_core": false,
+  "render": "cross",
+  "tiles": {
+   "top": "tall_grass_sprite",
+   "side": "tall_grass_sprite",
+   "bottom": "tall_grass_sprite"
+  },
+  "hardness": 0,
+  "tool": "hand",
+  "tier": 0,
+  "sound": "grass",
+  "light": 0,
+  "solid": false,
+  "transparent": true,
+  "blend": false,
+  "interact": null,
+  "drops": [
+   {
+    "item": "fiber",
+    "min": 1,
+    "max": 1,
+    "chance": 0.35
+   },
+   {
+    "item": "wheat_seeds",
+    "min": 1,
+    "max": 1,
+    "chance": 0.1
+   },
+   {
+    "item": "carrot_seeds",
+    "min": 1,
+    "max": 1,
+    "chance": 0.04
+   }
+  ]
+ },
+ {
+  "id": "wild_flower",
+  "name": "Wild Flower",
+  "category": "Wood & Vegetation Blocks",
+  "alpha_core": false,
+  "render": "cross",
+  "tiles": {
+   "top": "wild_flower_sprite",
+   "side": "wild_flower_sprite",
+   "bottom": "wild_flower_sprite"
+  },
+  "hardness": 0,
+  "tool": "hand",
+  "tier": 0,
+  "sound": "grass",
+  "light": 0,
+  "solid": false,
+  "transparent": true,
+  "blend": false,
+  "interact": null,
+  "drops": [
+   {
+    "item": "wild_flower",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "red_mushroom",
+  "name": "Crimson Mushroom",
+  "category": "Wood & Vegetation Blocks",
+  "alpha_core": false,
+  "render": "cross",
+  "tiles": {
+   "top": "red_mushroom_sprite",
+   "side": "red_mushroom_sprite",
+   "bottom": "red_mushroom_sprite"
+  },
+  "hardness": 0,
+  "tool": "hand",
+  "tier": 0,
+  "sound": "grass",
+  "light": 0,
+  "solid": false,
+  "transparent": true,
+  "blend": false,
+  "interact": null,
+  "drops": [
+   {
+    "item": "red_mushroom",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "blue_mushroom",
+  "name": "Azure Mushroom",
+  "category": "Wood & Vegetation Blocks",
+  "alpha_core": false,
+  "render": "cross",
+  "tiles": {
+   "top": "blue_mushroom_sprite",
+   "side": "blue_mushroom_sprite",
+   "bottom": "blue_mushroom_sprite"
+  },
+  "hardness": 0,
+  "tool": "hand",
+  "tier": 0,
+  "sound": "grass",
+  "light": 6,
+  "solid": false,
+  "transparent": true,
+  "blend": false,
+  "interact": null,
+  "drops": [
+   {
+    "item": "blue_mushroom",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "coal_ore",
+  "name": "Coal Ore",
+  "category": "Mineral & Ore Blocks",
+  "alpha_core": true,
+  "render": "cube",
+  "tiles": {
+   "top": "coal_ore",
+   "side": "coal_ore",
+   "bottom": "coal_ore"
+  },
+  "hardness": 3,
+  "tool": "pickaxe",
+  "tier": 0,
+  "sound": "stone",
+  "light": 0,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": null,
+  "drops": [
+   {
+    "item": "coal",
+    "min": 1,
+    "max": 2,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "copper_vein",
+  "name": "Copper Vein",
+  "category": "Mineral & Ore Blocks",
+  "alpha_core": false,
+  "render": "cube",
+  "tiles": {
+   "top": "copper_vein",
+   "side": "copper_vein",
+   "bottom": "copper_vein"
+  },
+  "hardness": 3,
+  "tool": "pickaxe",
+  "tier": 1,
+  "sound": "stone",
+  "light": 0,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": null,
+  "drops": [
+   {
+    "item": "copper_vein",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "iron_ore",
+  "name": "Iron Ore",
+  "category": "Mineral & Ore Blocks",
+  "alpha_core": true,
+  "render": "cube",
+  "tiles": {
+   "top": "iron_ore",
+   "side": "iron_ore",
+   "bottom": "iron_ore"
+  },
+  "hardness": 3,
+  "tool": "pickaxe",
+  "tier": 1,
+  "sound": "stone",
+  "light": 0,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": null,
+  "drops": [
+   {
+    "item": "iron_ore_item",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "gold_ore",
+  "name": "Gold Ore",
+  "category": "Mineral & Ore Blocks",
+  "alpha_core": false,
+  "render": "cube",
+  "tiles": {
+   "top": "gold_ore",
+   "side": "gold_ore",
+   "bottom": "gold_ore"
+  },
+  "hardness": 3.5,
+  "tool": "pickaxe",
+  "tier": 2,
+  "sound": "stone",
+  "light": 0,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": null,
+  "drops": [
+   {
+    "item": "gold_ore",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "luminite_ore",
+  "name": "Luminite Ore",
+  "category": "Mineral & Ore Blocks",
+  "alpha_core": false,
+  "render": "cube",
+  "tiles": {
+   "top": "luminite_ore",
+   "side": "luminite_ore",
+   "bottom": "luminite_ore"
+  },
+  "hardness": 4,
+  "tool": "pickaxe",
+  "tier": 2,
+  "sound": "stone",
+  "light": 9,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": null,
+  "drops": [
+   {
+    "item": "luminite_shard",
+    "min": 1,
+    "max": 3,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "ruby_deposit",
+  "name": "Ruby Deposit",
+  "category": "Mineral & Ore Blocks",
+  "alpha_core": false,
+  "render": "cube",
+  "tiles": {
+   "top": "ruby_deposit",
+   "side": "ruby_deposit",
+   "bottom": "ruby_deposit"
+  },
+  "hardness": 4,
+  "tool": "pickaxe",
+  "tier": 2,
+  "sound": "stone",
+  "light": 0,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": null,
+  "drops": [
+   {
+    "item": "ruby_deposit",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "quartz_deposit",
+  "name": "Quartz Deposit",
+  "category": "Mineral & Ore Blocks",
+  "alpha_core": false,
+  "render": "cube",
+  "tiles": {
+   "top": "quartz_deposit",
+   "side": "quartz_deposit",
+   "bottom": "quartz_deposit"
+  },
+  "hardness": 3,
+  "tool": "pickaxe",
+  "tier": 1,
+  "sound": "stone",
+  "light": 0,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": null,
+  "drops": [
+   {
+    "item": "quartz",
+    "min": 1,
+    "max": 2,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "volcanic_core",
+  "name": "Volcanic Core",
+  "category": "Mineral & Ore Blocks",
+  "alpha_core": false,
+  "render": "cube",
+  "tiles": {
+   "top": "volcanic_core",
+   "side": "volcanic_core",
+   "bottom": "volcanic_core"
+  },
+  "hardness": 5,
+  "tool": "pickaxe",
+  "tier": 2,
+  "sound": "stone",
+  "light": 7,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": null,
+  "drops": [
+   {
+    "item": "volcanic_core",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "oak_planks",
+  "name": "Oak Planks",
+  "category": "Building Blocks",
+  "alpha_core": true,
+  "render": "cube",
+  "tiles": {
+   "top": "oak_planks",
+   "side": "oak_planks",
+   "bottom": "oak_planks"
+  },
+  "hardness": 2,
+  "tool": "axe",
+  "tier": 0,
+  "sound": "wood",
+  "light": 0,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": null,
+  "fuel": 15,
+  "drops": [
+   {
+    "item": "oak_planks",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "pine_planks",
+  "name": "Frostpine Planks",
+  "category": "Building Blocks",
+  "alpha_core": false,
+  "render": "cube",
+  "tiles": {
+   "top": "pine_planks",
+   "side": "pine_planks",
+   "bottom": "pine_planks"
+  },
+  "hardness": 2,
+  "tool": "axe",
+  "tier": 0,
+  "sound": "wood",
+  "light": 0,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": null,
+  "fuel": 15,
+  "drops": [
+   {
+    "item": "pine_planks",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "amber_planks",
+  "name": "Amberwood Planks",
+  "category": "Building Blocks",
+  "alpha_core": false,
+  "render": "cube",
+  "tiles": {
+   "top": "amber_planks",
+   "side": "amber_planks",
+   "bottom": "amber_planks"
+  },
+  "hardness": 2,
+  "tool": "axe",
+  "tier": 0,
+  "sound": "wood",
+  "light": 0,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": null,
+  "fuel": 15,
+  "drops": [
+   {
+    "item": "amber_planks",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "stone_bricks",
+  "name": "Stone Bricks",
+  "category": "Building Blocks",
+  "alpha_core": true,
+  "render": "cube",
+  "tiles": {
+   "top": "stone_bricks",
+   "side": "stone_bricks",
+   "bottom": "stone_bricks"
+  },
+  "hardness": 2,
+  "tool": "pickaxe",
+  "tier": 0,
+  "sound": "stone",
+  "light": 0,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": null,
+  "drops": [
+   {
+    "item": "stone_bricks",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "mossy_bricks",
+  "name": "Mossy Bricks",
+  "category": "Building Blocks",
+  "alpha_core": false,
+  "render": "cube",
+  "tiles": {
+   "top": "mossy_bricks",
+   "side": "mossy_bricks",
+   "bottom": "mossy_bricks"
+  },
+  "hardness": 2,
+  "tool": "pickaxe",
+  "tier": 0,
+  "sound": "stone",
+  "light": 0,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": null,
+  "drops": [
+   {
+    "item": "mossy_bricks",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "fired_bricks",
+  "name": "Fired Bricks",
+  "category": "Building Blocks",
+  "alpha_core": false,
+  "render": "cube",
+  "tiles": {
+   "top": "fired_bricks",
+   "side": "fired_bricks",
+   "bottom": "fired_bricks"
+  },
+  "hardness": 2,
+  "tool": "pickaxe",
+  "tier": 0,
+  "sound": "stone",
+  "light": 0,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": null,
+  "drops": [
+   {
+    "item": "fired_bricks",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "sandstone",
+  "name": "Sandstone",
+  "category": "Building Blocks",
+  "alpha_core": false,
+  "render": "cube",
+  "tiles": {
+   "top": "sandstone_top",
+   "side": "sandstone_side",
+   "bottom": "sandstone_bottom"
+  },
+  "hardness": 1.2,
+  "tool": "pickaxe",
+  "tier": 0,
+  "sound": "stone",
+  "light": 0,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": null,
+  "drops": [
+   {
+    "item": "sandstone",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "polished_stone",
+  "name": "Polished Stone",
+  "category": "Building Blocks",
+  "alpha_core": false,
+  "render": "cube",
+  "tiles": {
+   "top": "polished_stone",
+   "side": "polished_stone",
+   "bottom": "polished_stone"
+  },
+  "hardness": 2,
+  "tool": "pickaxe",
+  "tier": 0,
+  "sound": "stone",
+  "light": 0,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": null,
+  "drops": [
+   {
+    "item": "polished_stone",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "clear_glass",
+  "name": "Clear Glass",
+  "category": "Building Blocks",
+  "alpha_core": true,
+  "render": "cube",
+  "tiles": {
+   "top": "clear_glass",
+   "side": "clear_glass",
+   "bottom": "clear_glass"
+  },
+  "hardness": 0.3,
+  "tool": "hand",
+  "tier": 0,
+  "sound": "glass",
+  "light": 0,
+  "solid": true,
+  "transparent": true,
+  "blend": true,
+  "interact": null,
+  "drops": []
+ },
+ {
+  "id": "tinted_glass",
+  "name": "Tinted Glass",
+  "category": "Building Blocks",
+  "alpha_core": false,
+  "render": "cube",
+  "tiles": {
+   "top": "tinted_glass",
+   "side": "tinted_glass",
+   "bottom": "tinted_glass"
+  },
+  "hardness": 0.3,
+  "tool": "hand",
+  "tier": 0,
+  "sound": "glass",
+  "light": 0,
+  "solid": true,
+  "transparent": true,
+  "blend": true,
+  "interact": null,
+  "drops": []
+ },
+ {
+  "id": "marble",
+  "name": "Marble",
+  "category": "Building Blocks",
+  "alpha_core": false,
+  "render": "cube",
+  "tiles": {
+   "top": "marble",
+   "side": "marble",
+   "bottom": "marble"
+  },
+  "hardness": 2.5,
+  "tool": "pickaxe",
+  "tier": 0,
+  "sound": "stone",
+  "light": 0,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": null,
+  "drops": [
+   {
+    "item": "marble",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "luminite_glass",
+  "name": "Luminite Glass",
+  "category": "Building Blocks",
+  "alpha_core": false,
+  "render": "cube",
+  "tiles": {
+   "top": "luminite_glass",
+   "side": "luminite_glass",
+   "bottom": "luminite_glass"
+  },
+  "hardness": 0.5,
+  "tool": "hand",
+  "tier": 0,
+  "sound": "glass",
+  "light": 10,
+  "solid": true,
+  "transparent": true,
+  "blend": true,
+  "interact": null,
+  "drops": []
+ },
+ {
+  "id": "workbench",
+  "name": "Workbench",
+  "category": "Functional Blocks",
+  "alpha_core": false,
+  "render": "cube",
+  "tiles": {
+   "top": "workbench_top",
+   "side": "workbench_side",
+   "bottom": "workbench_bottom"
+  },
+  "hardness": 2.5,
+  "tool": "axe",
+  "tier": 0,
+  "sound": "wood",
+  "light": 0,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": "workbench",
+  "fuel": 15,
+  "drops": [
+   {
+    "item": "workbench",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "stone_furnace",
+  "name": "Stone Furnace",
+  "category": "Functional Blocks",
+  "alpha_core": false,
+  "render": "cube",
+  "tiles": {
+   "top": "stone_furnace_top",
+   "side": "stone_furnace_side",
+   "bottom": "stone_furnace_bottom",
+   "front": "stone_furnace_front",
+   "front_on": "stone_furnace_front_on"
+  },
+  "hardness": 3.5,
+  "tool": "pickaxe",
+  "tier": 0,
+  "sound": "stone",
+  "light": 0,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": "furnace",
+  "drops": [
+   {
+    "item": "stone_furnace",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "storage_crate",
+  "name": "Storage Crate",
+  "category": "Functional Blocks",
+  "alpha_core": false,
+  "render": "cube",
+  "tiles": {
+   "top": "storage_crate_top",
+   "side": "storage_crate_side",
+   "bottom": "storage_crate_bottom"
+  },
+  "hardness": 2.5,
+  "tool": "axe",
+  "tier": 0,
+  "sound": "wood",
+  "light": 0,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": "crate",
+  "fuel": 15,
+  "drops": [
+   {
+    "item": "storage_crate",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "oak_door",
+  "name": "Oak Door",
+  "category": "Functional Blocks",
+  "alpha_core": false,
+  "render": "door",
+  "tiles": {
+   "top": "oak_door_door_top",
+   "side": "oak_door_door_bottom",
+   "bottom": "oak_door_door_bottom",
+   "door_upper": "oak_door_door_top",
+   "door_lower": "oak_door_door_bottom"
+  },
+  "hardness": 3,
+  "tool": "axe",
+  "tier": 0,
+  "sound": "wood",
+  "light": 0,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": "door",
+  "fuel": 10,
+  "drops": [
+   {
+    "item": "oak_door",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "reinforced_door",
+  "name": "Reinforced Door",
+  "category": "Functional Blocks",
+  "alpha_core": false,
+  "render": "door",
+  "tiles": {
+   "top": "reinforced_door_door_top",
+   "side": "reinforced_door_door_bottom",
+   "bottom": "reinforced_door_door_bottom",
+   "door_upper": "reinforced_door_door_top",
+   "door_lower": "reinforced_door_door_bottom"
+  },
+  "hardness": 5,
+  "tool": "pickaxe",
+  "tier": 1,
+  "sound": "metal",
+  "light": 0,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": "door",
+  "drops": [
+   {
+    "item": "reinforced_door",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "hatch",
+  "name": "Wooden Hatch",
+  "category": "Functional Blocks",
+  "alpha_core": false,
+  "render": "box",
+  "tiles": {
+   "top": "hatch",
+   "side": "hatch",
+   "bottom": "hatch"
+  },
+  "hardness": 2,
+  "tool": "axe",
+  "tier": 0,
+  "sound": "wood",
+  "light": 0,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": "hatch",
+  "box": [
+   0,
+   0,
+   0,
+   16,
+   3,
+   16
+  ],
+  "drops": [
+   {
+    "item": "hatch",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "ladder",
+  "name": "Wooden Ladder",
+  "category": "Functional Blocks",
+  "alpha_core": false,
+  "render": "ladder",
+  "tiles": {
+   "top": "ladder_sprite",
+   "side": "ladder_sprite",
+   "bottom": "ladder_sprite"
+  },
+  "hardness": 0.4,
+  "tool": "axe",
+  "tier": 0,
+  "sound": "wood",
+  "light": 0,
+  "solid": false,
+  "transparent": true,
+  "blend": false,
+  "interact": null,
+  "fuel": 5,
+  "drops": [
+   {
+    "item": "ladder",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "torch",
+  "name": "Torch",
+  "category": "Functional Blocks",
+  "alpha_core": true,
+  "render": "torch",
+  "tiles": {
+   "top": "torch_sprite",
+   "side": "torch_sprite",
+   "bottom": "torch_sprite"
+  },
+  "hardness": 0,
+  "tool": "hand",
+  "tier": 0,
+  "sound": "wood",
+  "light": 14,
+  "solid": false,
+  "transparent": true,
+  "blend": false,
+  "interact": null,
+  "item": "torch_item",
+  "drops": [
+   {
+    "item": "torch_item",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "hanging_lantern",
+  "name": "Hanging Lantern",
+  "category": "Functional Blocks",
+  "alpha_core": false,
+  "render": "hanging",
+  "tiles": {
+   "top": "hanging_lantern_sprite",
+   "side": "hanging_lantern_sprite",
+   "bottom": "hanging_lantern_sprite"
+  },
+  "hardness": 0.5,
+  "tool": "hand",
+  "tier": 0,
+  "sound": "metal",
+  "light": 13,
+  "solid": false,
+  "transparent": true,
+  "blend": false,
+  "interact": null,
+  "drops": [
+   {
+    "item": "hanging_lantern",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "luminite_lamp",
+  "name": "Luminite Lamp",
+  "category": "Functional Blocks",
+  "alpha_core": false,
+  "render": "cube",
+  "tiles": {
+   "top": "luminite_lamp",
+   "side": "luminite_lamp",
+   "bottom": "luminite_lamp"
+  },
+  "hardness": 1,
+  "tool": "hand",
+  "tier": 0,
+  "sound": "glass",
+  "light": 15,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": null,
+  "drops": [
+   {
+    "item": "luminite_lamp",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "bed",
+  "name": "Simple Bed",
+  "category": "Functional Blocks",
+  "alpha_core": false,
+  "render": "box",
+  "tiles": {
+   "top": "bed_top",
+   "side": "bed_side",
+   "bottom": "bed_bottom"
+  },
+  "hardness": 0.6,
+  "tool": "hand",
+  "tier": 0,
+  "sound": "wood",
+  "light": 0,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": "bed",
+  "box": [
+   0,
+   0,
+   0,
+   16,
+   9,
+   16
+  ],
+  "drops": [
+   {
+    "item": "bed",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "rain_collector",
+  "name": "Rain Collector",
+  "category": "Functional Blocks",
+  "alpha_core": false,
+  "render": "cube",
+  "tiles": {
+   "top": "rain_collector_top",
+   "side": "rain_collector_side",
+   "bottom": "rain_collector_bottom"
+  },
+  "hardness": 1.5,
+  "tool": "axe",
+  "tier": 0,
+  "sound": "metal",
+  "light": 0,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": "rain_collector",
+  "drops": [
+   {
+    "item": "rain_collector",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "garden_plot",
+  "name": "Garden Plot",
+  "category": "Functional Blocks",
+  "alpha_core": false,
+  "render": "box",
+  "tiles": {
+   "top": "garden_plot_top",
+   "side": "garden_plot_side",
+   "bottom": "garden_plot_bottom"
+  },
+  "hardness": 0.6,
+  "tool": "shovel",
+  "tier": 0,
+  "sound": "dirt",
+  "light": 0,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": "garden_plot",
+  "box": [
+   0,
+   0,
+   0,
+   16,
+   15,
+   16
+  ],
+  "drops": [
+   {
+    "item": "dirt",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "compost_bin",
+  "name": "Compost Bin",
+  "category": "Functional Blocks",
+  "alpha_core": false,
+  "render": "cube",
+  "tiles": {
+   "top": "compost_bin_top",
+   "side": "compost_bin_side",
+   "bottom": "compost_bin_bottom"
+  },
+  "hardness": 1.5,
+  "tool": "axe",
+  "tier": 0,
+  "sound": "wood",
+  "light": 0,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": "compost_bin",
+  "drops": [
+   {
+    "item": "compost_bin",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "echo_stone",
+  "name": "Echo Stone",
+  "category": "Special Blocks \u2014 Identitas VoxelNest",
+  "alpha_core": false,
+  "render": "cube",
+  "tiles": {
+   "top": "echo_stone",
+   "side": "echo_stone",
+   "bottom": "echo_stone"
+  },
+  "hardness": 2.5,
+  "tool": "pickaxe",
+  "tier": 0,
+  "sound": "crystal",
+  "light": 0,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": "echo_stone",
+  "drops": [
+   {
+    "item": "echo_stone",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "glow_moss",
+  "name": "Glow Moss",
+  "category": "Special Blocks \u2014 Identitas VoxelNest",
+  "alpha_core": false,
+  "render": "carpet",
+  "tiles": {
+   "top": "glow_moss",
+   "side": "glow_moss",
+   "bottom": "glow_moss"
+  },
+  "hardness": 0.2,
+  "tool": "hand",
+  "tier": 0,
+  "sound": "grass",
+  "light": 8,
+  "solid": false,
+  "transparent": true,
+  "blend": false,
+  "interact": null,
+  "box": [
+   0,
+   0,
+   0,
+   16,
+   2,
+   16
+  ],
+  "drops": [
+   {
+    "item": "glow_moss",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "living_root",
+  "name": "Living Root",
+  "category": "Special Blocks \u2014 Identitas VoxelNest",
+  "alpha_core": false,
+  "render": "cube",
+  "tiles": {
+   "top": "living_root",
+   "side": "living_root",
+   "bottom": "living_root"
+  },
+  "hardness": 1,
+  "tool": "axe",
+  "tier": 0,
+  "sound": "wood",
+  "light": 0,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": null,
+  "drops": [
+   {
+    "item": "living_root",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "thermal_rock",
+  "name": "Thermal Rock",
+  "category": "Special Blocks \u2014 Identitas VoxelNest",
+  "alpha_core": false,
+  "render": "cube",
+  "tiles": {
+   "top": "thermal_rock",
+   "side": "thermal_rock",
+   "bottom": "thermal_rock"
+  },
+  "hardness": 2.5,
+  "tool": "pickaxe",
+  "tier": 0,
+  "sound": "stone",
+  "light": 5,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": null,
+  "drops": [
+   {
+    "item": "thermal_rock",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "wind_chime",
+  "name": "Wind Chime",
+  "category": "Special Blocks \u2014 Identitas VoxelNest",
+  "alpha_core": false,
+  "render": "hanging",
+  "tiles": {
+   "top": "wind_chime_sprite",
+   "side": "wind_chime_sprite",
+   "bottom": "wind_chime_sprite"
+  },
+  "hardness": 0.2,
+  "tool": "hand",
+  "tier": 0,
+  "sound": "metal",
+  "light": 0,
+  "solid": false,
+  "transparent": true,
+  "blend": false,
+  "interact": "wind_chime",
+  "drops": [
+   {
+    "item": "wind_chime",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "memory_crystal",
+  "name": "Memory Crystal",
+  "category": "Special Blocks \u2014 Identitas VoxelNest",
+  "alpha_core": false,
+  "render": "cube",
+  "tiles": {
+   "top": "memory_crystal",
+   "side": "memory_crystal",
+   "bottom": "memory_crystal"
+  },
+  "hardness": 3,
+  "tool": "pickaxe",
+  "tier": 1,
+  "sound": "crystal",
+  "light": 6,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": "memory_crystal",
+  "drops": [
+   {
+    "item": "memory_crystal",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "soft_moss",
+  "name": "Soft Moss",
+  "category": "Special Blocks \u2014 Identitas VoxelNest",
+  "alpha_core": false,
+  "render": "box",
+  "tiles": {
+   "top": "soft_moss",
+   "side": "soft_moss",
+   "bottom": "soft_moss"
+  },
+  "hardness": 0.2,
+  "tool": "hand",
+  "tier": 0,
+  "sound": "grass",
+  "light": 0,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": null,
+  "box": [
+   0,
+   0,
+   0,
+   16,
+   14,
+   16
+  ],
+  "drops": [
+   {
+    "item": "soft_moss",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "pulse_crystal",
+  "name": "Pulse Crystal",
+  "category": "Special Blocks \u2014 Identitas VoxelNest",
+  "alpha_core": false,
+  "render": "cube",
+  "tiles": {
+   "top": "pulse_crystal",
+   "side": "pulse_crystal",
+   "bottom": "pulse_crystal"
+  },
+  "hardness": 3,
+  "tool": "pickaxe",
+  "tier": 1,
+  "sound": "crystal",
+  "light": 8,
+  "solid": true,
+  "transparent": false,
+  "blend": false,
+  "interact": null,
+  "drops": [
+   {
+    "item": "pulse_crystal",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "water",
+  "name": "Water",
+  "category": "Extra (diturunkan dari PRD \u00a73.2/6.6)",
+  "alpha_core": false,
+  "render": "fluid",
+  "tiles": {
+   "top": "water",
+   "side": "water",
+   "bottom": "water"
+  },
+  "hardness": -1,
+  "tool": "hand",
+  "tier": 0,
+  "sound": "water",
+  "light": 0,
+  "solid": false,
+  "transparent": true,
+  "blend": true,
+  "interact": null,
+  "drops": []
+ },
+ {
+  "id": "wheat_crop",
+  "name": "Wheat Crop",
+  "category": "Extra (diturunkan dari PRD \u00a73.2/6.6)",
+  "alpha_core": false,
+  "render": "cross",
+  "tiles": {
+   "top": "wheat_0",
+   "side": "wheat_0",
+   "bottom": "wheat_0"
+  },
+  "hardness": 0,
+  "tool": "hand",
+  "tier": 0,
+  "sound": "grass",
+  "light": 0,
+  "solid": false,
+  "transparent": true,
+  "blend": false,
+  "interact": null,
+  "crop": "wheat",
+  "drops": [],
+  "stages": [
+   "wheat_0",
+   "wheat_1",
+   "wheat_2",
+   "wheat_3"
+  ]
+ },
+ {
+  "id": "carrot_crop",
+  "name": "Carrot Crop",
+  "category": "Extra (diturunkan dari PRD \u00a73.2/6.6)",
+  "alpha_core": false,
+  "render": "cross",
+  "tiles": {
+   "top": "carrot_0",
+   "side": "carrot_0",
+   "bottom": "carrot_0"
+  },
+  "hardness": 0,
+  "tool": "hand",
+  "tier": 0,
+  "sound": "grass",
+  "light": 0,
+  "solid": false,
+  "transparent": true,
+  "blend": false,
+  "interact": null,
+  "crop": "carrot",
+  "drops": [],
+  "stages": [
+   "carrot_0",
+   "carrot_1",
+   "carrot_2",
+   "carrot_3"
+  ]
+ },
+ {
+  "id": "berry_crop",
+  "name": "Berry Bush",
+  "category": "Extra (diturunkan dari PRD \u00a73.2/6.6)",
+  "alpha_core": false,
+  "render": "cross",
+  "tiles": {
+   "top": "berry_0",
+   "side": "berry_0",
+   "bottom": "berry_0"
+  },
+  "hardness": 0,
+  "tool": "hand",
+  "tier": 0,
+  "sound": "grass",
+  "light": 0,
+  "solid": false,
+  "transparent": true,
+  "blend": false,
+  "interact": null,
+  "crop": "berry",
+  "drops": [],
+  "stages": [
+   "berry_0",
+   "berry_1",
+   "berry_2",
+   "berry_3"
+  ]
+ },
+ {
+  "id": "oak_sapling_block",
+  "name": "Oak Sapling",
+  "category": "Extra (diturunkan dari PRD \u00a73.2/6.6)",
+  "alpha_core": false,
+  "render": "cross",
+  "tiles": {
+   "top": "oak_sapling",
+   "side": "oak_sapling",
+   "bottom": "oak_sapling"
+  },
+  "hardness": 0,
+  "tool": "hand",
+  "tier": 0,
+  "sound": "grass",
+  "light": 0,
+  "solid": false,
+  "transparent": true,
+  "blend": false,
+  "interact": null,
+  "sapling": "oak",
+  "drops": [
+   {
+    "item": "oak_sapling",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "pine_sapling_block",
+  "name": "Frostpine Sapling",
+  "category": "Extra (diturunkan dari PRD \u00a73.2/6.6)",
+  "alpha_core": false,
+  "render": "cross",
+  "tiles": {
+   "top": "pine_sapling",
+   "side": "pine_sapling",
+   "bottom": "pine_sapling"
+  },
+  "hardness": 0,
+  "tool": "hand",
+  "tier": 0,
+  "sound": "grass",
+  "light": 0,
+  "solid": false,
+  "transparent": true,
+  "blend": false,
+  "interact": null,
+  "sapling": "pine",
+  "drops": [
+   {
+    "item": "pine_sapling",
+    "min": 1,
+    "max": 1,
+    "chance": 1
+   }
+  ]
+ }
+]

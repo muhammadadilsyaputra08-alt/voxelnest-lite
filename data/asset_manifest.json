@@ -1,0 +1,32 @@
+{
+ "source": "/mnt/user-data/uploads/voxelnest_lite_assets_v03.zip",
+ "copied": {
+  "assets/models/mobs/meadow_deer.glb": "0561c4a4756795ee",
+  "assets/models/mobs/cluckbird.glb": "db660e1ad46ba6c3",
+  "assets/models/mobs/woolly_sheep.glb": "3603592407dab522",
+  "assets/models/mobs/burrow_rabbit.glb": "6a4fba1401ebd316",
+  "assets/models/mobs/pond_duck.glb": "8a336fc440ce6abd",
+  "assets/models/mobs/timber_bear.glb": "0da002e59679a773",
+  "assets/models/mobs/dusk_wolf.glb": "70d1a8aba2c1f726",
+  "assets/models/mobs/amber_bee.glb": "ec17730b5fbab8d9",
+  "assets/models/mobs/cave_bat.glb": "6a6287e99da91dde",
+  "assets/models/mobs/stone_turtle.glb": "c6049e29d2d2bd02",
+  "assets/models/mobs/hollow_walker.glb": "42c6d623a68df5b0",
+  "assets/models/mobs/thorn_crawler.glb": "15043328baada75d",
+  "assets/models/mobs/bone_ranger.glb": "ab89de657f4114ad",
+  "assets/models/mobs/cave_stalker.glb": "be9c96d146d03161",
+  "assets/models/mobs/ember_slime.glb": "9c4e68b711a0efc8",
+  "assets/models/mobs/night_howler.glb": "c60dab5f4fbd896c",
+  "assets/models/player/player_miner_rigged.glb": "e0b489cfabb3d421",
+  "assets/models/player/player_farmer_rigged.glb": "5c27270938e33432",
+  "assets/models/player/player_ranger_rigged.glb": "d92534c0a2a87d7e",
+  "assets/models/player/player_explorer_rigged.glb": "9adcc9e0f4edddba",
+  "assets/models/player/player_rigged.glb": "7e84c941b7f8becf",
+  "assets/models/villagers/villager_woman_healer_f_rigged.glb": "b4e681f91e0189af",
+  "assets/models/villagers/villager_man_rigged.glb": "282b56258d5c4c5e",
+  "assets/models/villagers/villager_man_smith_m_rigged.glb": "52fbf6babb9d71b2",
+  "assets/models/villagers/villager_woman_rigged.glb": "0e93e5c52ff3dfe2",
+  "assets/models/villagers/villager_woman_weaver_f_rigged.glb": "e311fb4b0175d45f",
+  "assets/models/villagers/villager_man_farmer_m_rigged.glb": "41e199fefbd114e7"
+ }
+}

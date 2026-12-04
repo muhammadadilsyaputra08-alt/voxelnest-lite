@@ -1,11 +1,4 @@
-/target
-/android/app/src/main/jniLibs
-**/*.rs.bk
-.DS_Store
-*.apk
-*.aab
-.idea/
-.vscode/
-*.log
-/temp_*
-/assets_v03*
+target/
+saves/
+*.tmp
+__pycache__/
